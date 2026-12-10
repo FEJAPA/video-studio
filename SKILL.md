@@ -36,13 +36,11 @@ the other scripts run with any Python that has numpy. Run scripts from `SKILL/sc
    platform (default all three), duration (default 30 s; 15-20 s for a single punchline, 45-60 s for tutorials),
    tone, input (footage or none).
 3. **Format** - Shortlist 2 entries in `formats/index.json` by `keywords`/`best_for`, rule out `avoid_for`,
-   pick one (or combine: structure from one, look from another) and say why in one line. Read its GUIDE fully
-   and look at `preview.png`.
-4. **Creative round** - For a video made from scratch, spawn 3 subagents in parallel (default model, unless the user asks for another), each
-   given the brief, the chosen GUIDE path and the references, each asked for ONE distinct concept: 3 hook
-   options, the full beat-by-beat script sized to the duration, and the visual idea per beat. Pick the best
-   hook and script (or merge), judged against the viral checklist in `references/hooks-retention.md`.
-   Skip this round for quick edits of the user's footage or when the user wants speed.
+   pick one (or combine: structure from one, look from another) and say why in one line. Read its GUIDE and
+   copy `example/timeline.json` as the starting point; open `preview.png` only if the GUIDE leaves the look unclear.
+4. **Hook** - Write 3 hook options yourself (different formulas from `references/hooks-retention.md`), pick
+   the strongest against its viral checklist and say why in one line. Do not spawn subagents for this unless
+   the user asks for a brainstorm or several concepts; then use at most 3, on the default model.
 5. **Script** - Write `script.txt`: one beat per line, blank line for a longer pause. Hook in the first line,
    payoff before the end, loopable last line when it fits. Size it with the words-per-second in
    `references/scriptwriting.md`. Natural spoken PT-BR or English, numbers written as words if they must be
@@ -67,14 +65,26 @@ the other scripts run with any Python that has numpy. Run scripts from `SKILL/sc
    - all text inside the safe box, captions between y 1000 and 1300, nothing else in that band while
      captions show.
 9. **Check stills** - `python qa.py validate <job>` (fix every problem) and `python qa.py stills <job>`.
-   Open `qa/sheet.png` and individual stills; fix clipped, overlapping, tiny or off-center text, empty
-   scenes, low contrast, captions covering graphics. Repeat until clean (usually 1-3 rounds).
+   Open `qa/sheet.png` (one image with every scene); open a single still only to inspect a tile that looks
+   wrong. Fix clipped, overlapping, tiny or off-center text, empty scenes, low contrast, captions covering
+   graphics. Stop after 2 rounds unless something is still visibly broken.
 10. **Render** - `node ~/.video-studio/engine/render.mjs <job>` (run in the background; ~1-3 min for 30 s),
     then `python finish.py <job>/out/video.mp4 <job>/final.mp4` and `python qa.py video <job>/final.mp4`.
     Look at `<job>/qa-frames/sheet.png` (one frame every 3 s); target -14 LUFS (+-1).
 11. **Deliver** - Give the path of `final.mp4`, the format and hook you chose, a suggested post caption and
     3-5 hashtags in the video's language, and what to change if they want another version (edit
     timeline.json or script.txt and rerun from the matching step).
+
+## Usage budget
+
+The skill must fit any Claude plan, not only Max. The heavy work (voice, captions, music, SFX, render, QA)
+runs locally and costs no tokens; keep the model's share small:
+- no subagents unless the user asks for them (step 4);
+- read only the GUIDE of the chosen format and the parts of the references you need (search them with grep
+  instead of reading them whole); `types.ts` only when a field is unclear;
+- start the timeline from the format's example instead of writing it from scratch;
+- look at QA images as contact sheets, one per round, and keep to 2 rounds;
+- never read audio or video files, or JSON longer than you need (print the fields with a one-line script).
 
 ## Rules
 
