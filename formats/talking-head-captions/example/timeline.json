@@ -1,0 +1,749 @@
+{
+ "meta": {
+  "title": "Talking head + legendas",
+  "lang": "pt-BR",
+  "format": "talking-head-captions"
+ },
+ "theme": {
+  "bg": "#08090F",
+  "accent": "#FFE14D",
+  "accent2": "#FF4D8D",
+  "fontDisplay": "Anton",
+  "captionFont": "Montserrat",
+  "grade": "none"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "duration": 3.2,
+   "transitionIn": "cut",
+   "background": {
+    "type": "spotlight",
+    "color": "#08090F",
+    "light": "#3B4BFF55"
+   },
+   "note": "Real version: background.type='video' (cover, muted:false), zooms:[{at:1.4,dur:1.4,scale:1.15,x:540,y:620}] on the word 'amador'.",
+   "layers": [
+    {
+     "type": "shape",
+     "kind": "ring",
+     "w": 520,
+     "h": 520,
+     "color": "#2B2F44",
+     "stroke": 14,
+     "y": 780,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "icon",
+     "name": "user",
+     "size": 330,
+     "color": "#6C7396",
+     "y": 780,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "text",
+     "text": "[ clipe do apresentador ]",
+     "size": 32,
+     "weight": 600,
+     "color": "#6C7396",
+     "y": 1060,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "title",
+     "text": "Seu vídeo parece amador",
+     "highlight": [
+      "amador"
+     ],
+     "size": 104,
+     "y": 370,
+     "anim": "slam",
+     "maxWidth": 860
+    },
+    {
+     "type": "emoji",
+     "char": "😬",
+     "size": 150,
+     "x": 800,
+     "y": 560,
+     "at": 1.5,
+     "anim": "pop",
+     "rotate": 10
+    }
+   ]
+  },
+  {
+   "id": "promessa",
+   "duration": 3.8,
+   "transitionIn": "cut",
+   "background": {
+    "type": "spotlight",
+    "color": "#08090F",
+    "light": "#3B4BFF55"
+   },
+   "note": "Jump cut: same framing, new punch-in (zoom 1.12) hides the cut.",
+   "layers": [
+    {
+     "type": "shape",
+     "kind": "ring",
+     "w": 520,
+     "h": 520,
+     "color": "#2B2F44",
+     "stroke": 14,
+     "y": 780,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "icon",
+     "name": "user",
+     "size": 330,
+     "color": "#6C7396",
+     "y": 780,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "text",
+     "text": "[ clipe do apresentador ]",
+     "size": 32,
+     "weight": 600,
+     "color": "#6C7396",
+     "y": 1060,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "badge",
+     "text": "3 detalhes · 10 segundos",
+     "size": 40,
+     "y": 330,
+     "anim": "pop"
+    },
+    {
+     "type": "emoji",
+     "char": "⏱️",
+     "size": 150,
+     "x": 790,
+     "y": 560,
+     "at": 1.4,
+     "anim": "pop",
+     "rotate": -8
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "duration": 5.0,
+   "transitionIn": "whip-left",
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#08090F",
+     "#14204D"
+    ],
+    "angle": 170
+   },
+   "note": "B-roll cutaway over the speaker (image/video layer in the real version); voice continues.",
+   "layers": [
+    {
+     "type": "badge",
+     "text": "Detalhe 1/3",
+     "size": 38,
+     "y": 330
+    },
+    {
+     "type": "title",
+     "text": "ÁUDIO",
+     "size": 170,
+     "y": 500,
+     "anim": "slam"
+    },
+    {
+     "type": "card",
+     "title": "Áudio limpo",
+     "body": "perto do mic, longe do eco",
+     "emoji": "🎙️",
+     "w": 860,
+     "y": 820,
+     "at": 0.5,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "id": "luz",
+   "duration": 5.0,
+   "transitionIn": "whip-left",
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#08090F",
+     "#3A2A0A"
+    ],
+    "angle": 170
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "Detalhe 2/3",
+     "size": 38,
+     "y": 330
+    },
+    {
+     "type": "title",
+     "text": "LUZ",
+     "size": 170,
+     "y": 500,
+     "anim": "slam"
+    },
+    {
+     "type": "split",
+     "left": {
+      "label": "Contraluz",
+      "text": "rosto escuro",
+      "color": "#3A1A1A"
+     },
+     "right": {
+      "label": "Luz de frente",
+      "text": "rosto claro",
+      "color": "#13361F"
+     },
+     "h": 380,
+     "y": 830,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "silencio",
+   "duration": 3.0,
+   "transitionIn": "zoom-punch",
+   "background": {
+    "type": "spotlight",
+    "color": "#08090F",
+    "light": "#3B4BFF55"
+   },
+   "layers": [
+    {
+     "type": "shape",
+     "kind": "ring",
+     "w": 520,
+     "h": 520,
+     "color": "#2B2F44",
+     "stroke": 14,
+     "y": 780,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "icon",
+     "name": "user",
+     "size": 330,
+     "color": "#6C7396",
+     "y": 780,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "text",
+     "text": "[ clipe do apresentador ]",
+     "size": 32,
+     "weight": 600,
+     "color": "#6C7396",
+     "y": 1060,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "title",
+     "text": "Corte o silêncio",
+     "highlight": [
+      "silêncio"
+     ],
+     "size": 104,
+     "y": 370,
+     "anim": "kinetic"
+    },
+    {
+     "type": "emoji",
+     "char": "✂️",
+     "size": 150,
+     "x": 800,
+     "y": 560,
+     "at": 1.2,
+     "anim": "pop",
+     "rotate": 12
+    }
+   ]
+  },
+  {
+   "id": "pausa",
+   "duration": 2.8,
+   "transitionIn": "cut",
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#08090F",
+     "#2A1050"
+    ],
+    "angle": 170
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "Detalhe 3/3",
+     "size": 38,
+     "y": 330
+    },
+    {
+     "type": "counter",
+     "from": 1.5,
+     "to": 0.4,
+     "decimals": 1,
+     "suffix": " s",
+     "size": 240,
+     "y": 640,
+     "countDur": 1.4,
+     "label": "pausa máxima"
+    },
+    {
+     "type": "shape",
+     "kind": "underline",
+     "w": 520,
+     "h": 70,
+     "stroke": 12,
+     "y": 800,
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "duration": 5.0,
+   "transitionIn": "flash",
+   "background": {
+    "type": "spotlight",
+    "color": "#08090F",
+    "light": "#3B4BFF55"
+   },
+   "layers": [
+    {
+     "type": "shape",
+     "kind": "ring",
+     "w": 520,
+     "h": 520,
+     "color": "#2B2F44",
+     "stroke": 14,
+     "y": 810,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "icon",
+     "name": "user",
+     "size": 330,
+     "color": "#6C7396",
+     "y": 810,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "text",
+     "text": "[ clipe do apresentador ]",
+     "size": 32,
+     "weight": 600,
+     "color": "#6C7396",
+     "y": 1090,
+     "anim": "none",
+     "exit": "none"
+    },
+    {
+     "type": "cta",
+     "text": "Salva esse vídeo",
+     "icon": "star",
+     "sub": "e grave o próximo",
+     "y": 390,
+     "anim": "pop"
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "preset": "karaoke-pop",
+  "y": 1200,
+  "size": 84,
+  "maxWords": 3,
+  "keywords": [
+   "amador",
+   "áudio",
+   "luz",
+   "silêncio"
+  ],
+  "words": [
+   {
+    "text": "Seu",
+    "start": 0.1,
+    "end": 0.3
+   },
+   {
+    "text": "vídeo",
+    "start": 0.34,
+    "end": 0.63
+   },
+   {
+    "text": "parece",
+    "start": 0.67,
+    "end": 1.01
+   },
+   {
+    "text": "amador",
+    "start": 1.05,
+    "end": 1.39,
+    "emph": true
+   },
+   {
+    "text": "por",
+    "start": 1.43,
+    "end": 1.63
+   },
+   {
+    "text": "causa",
+    "start": 1.67,
+    "end": 1.96
+   },
+   {
+    "text": "de",
+    "start": 2.0,
+    "end": 2.15
+   },
+   {
+    "text": "três",
+    "start": 2.19,
+    "end": 2.44
+   },
+   {
+    "text": "detalhes.",
+    "start": 2.48,
+    "end": 2.96
+   },
+   {
+    "text": "O",
+    "start": 3.3,
+    "end": 3.41
+   },
+   {
+    "text": "último",
+    "start": 3.45,
+    "end": 3.83
+   },
+   {
+    "text": "você",
+    "start": 3.87,
+    "end": 4.14
+   },
+   {
+    "text": "corrige",
+    "start": 4.18,
+    "end": 4.6
+   },
+   {
+    "text": "em",
+    "start": 4.64,
+    "end": 4.81
+   },
+   {
+    "text": "dez",
+    "start": 4.85,
+    "end": 5.06
+   },
+   {
+    "text": "segundos,",
+    "start": 5.1,
+    "end": 5.63
+   },
+   {
+    "text": "sem",
+    "start": 5.67,
+    "end": 5.89
+   },
+   {
+    "text": "gastar",
+    "start": 5.93,
+    "end": 6.3
+   },
+   {
+    "text": "nada.",
+    "start": 6.34,
+    "end": 6.66
+   },
+   {
+    "text": "Primeiro:",
+    "start": 7.2,
+    "end": 7.87
+   },
+   {
+    "text": "áudio.",
+    "start": 7.91,
+    "end": 8.39,
+    "emph": true
+   },
+   {
+    "text": "Grave",
+    "start": 8.43,
+    "end": 8.84
+   },
+   {
+    "text": "perto",
+    "start": 8.88,
+    "end": 9.3
+   },
+   {
+    "text": "do",
+    "start": 9.34,
+    "end": 9.55
+   },
+   {
+    "text": "microfone",
+    "start": 9.59,
+    "end": 10.27
+   },
+   {
+    "text": "e",
+    "start": 10.31,
+    "end": 10.46
+   },
+   {
+    "text": "longe",
+    "start": 10.5,
+    "end": 10.91
+   },
+   {
+    "text": "do",
+    "start": 10.95,
+    "end": 11.17
+   },
+   {
+    "text": "eco.",
+    "start": 11.21,
+    "end": 11.56
+   },
+   {
+    "text": "Segundo:",
+    "start": 12.2,
+    "end": 12.83
+   },
+   {
+    "text": "luz.",
+    "start": 12.87,
+    "end": 13.23,
+    "emph": true
+   },
+   {
+    "text": "Fique",
+    "start": 13.27,
+    "end": 13.69
+   },
+   {
+    "text": "de",
+    "start": 13.73,
+    "end": 13.96
+   },
+   {
+    "text": "frente",
+    "start": 14.0,
+    "end": 14.49
+   },
+   {
+    "text": "pra",
+    "start": 14.53,
+    "end": 14.83
+   },
+   {
+    "text": "janela,",
+    "start": 14.87,
+    "end": 15.43
+   },
+   {
+    "text": "nunca",
+    "start": 15.47,
+    "end": 15.89
+   },
+   {
+    "text": "de",
+    "start": 15.93,
+    "end": 16.16
+   },
+   {
+    "text": "costas.",
+    "start": 16.2,
+    "end": 16.76
+   },
+   {
+    "text": "Terceiro:",
+    "start": 17.2,
+    "end": 17.74
+   },
+   {
+    "text": "corte",
+    "start": 17.78,
+    "end": 18.12
+   },
+   {
+    "text": "o",
+    "start": 18.16,
+    "end": 18.27
+   },
+   {
+    "text": "silêncio.",
+    "start": 18.31,
+    "end": 18.86,
+    "emph": true
+   },
+   {
+    "text": "Pausa",
+    "start": 18.9,
+    "end": 19.23
+   },
+   {
+    "text": "maior",
+    "start": 19.27,
+    "end": 19.6
+   },
+   {
+    "text": "que",
+    "start": 19.64,
+    "end": 19.87
+   },
+   {
+    "text": "meio",
+    "start": 19.91,
+    "end": 20.18
+   },
+   {
+    "text": "segundo",
+    "start": 20.22,
+    "end": 20.66
+   },
+   {
+    "text": "faz",
+    "start": 20.7,
+    "end": 20.93
+   },
+   {
+    "text": "o",
+    "start": 20.97,
+    "end": 21.09
+   },
+   {
+    "text": "vídeo",
+    "start": 21.13,
+    "end": 21.46
+   },
+   {
+    "text": "parecer",
+    "start": 21.5,
+    "end": 21.94
+   },
+   {
+    "text": "lento.",
+    "start": 21.98,
+    "end": 22.36
+   },
+   {
+    "text": "Salva",
+    "start": 23.0,
+    "end": 23.44
+   },
+   {
+    "text": "pra",
+    "start": 23.48,
+    "end": 23.78
+   },
+   {
+    "text": "gravar",
+    "start": 23.82,
+    "end": 24.33
+   },
+   {
+    "text": "o",
+    "start": 24.37,
+    "end": 24.54
+   },
+   {
+    "text": "próximo.",
+    "start": 24.58,
+    "end": 25.23
+   },
+   {
+    "text": "Qual",
+    "start": 25.27,
+    "end": 25.64
+   },
+   {
+    "text": "desses",
+    "start": 25.68,
+    "end": 26.19
+   },
+   {
+    "text": "você",
+    "start": 26.23,
+    "end": 26.6
+   },
+   {
+    "text": "ainda",
+    "start": 26.64,
+    "end": 27.08
+   },
+   {
+    "text": "erra?",
+    "start": 27.12,
+    "end": 27.56
+   }
+  ]
+ },
+ "effects": [
+  {
+   "type": "shake",
+   "at": 0.15,
+   "dur": 0.35,
+   "intensity": 0.6
+  },
+  {
+   "type": "zoom",
+   "at": 1.4,
+   "dur": 1.4,
+   "scale": 1.1
+  },
+  {
+   "type": "zoom",
+   "at": 4.6,
+   "dur": 1.6,
+   "scale": 1.1
+  },
+  {
+   "type": "zoom",
+   "at": 17.8,
+   "dur": 1.8,
+   "scale": 1.12
+  },
+  {
+   "type": "flash",
+   "at": 22.8,
+   "dur": 0.15
+  }
+ ],
+ "overlays": {
+  "progress": {
+   "color": "#FFE14D",
+   "position": "top"
+  },
+  "grain": 0.05,
+  "vignette": 0.3
+ }
+}
