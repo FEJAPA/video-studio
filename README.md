@@ -20,7 +20,7 @@ Funciona em português e inglês.
 | Animação e render | motor em Remotion com mais de 25 tipos de elemento (`engine/`) | local |
 | Conferência | validação do layout, folhas de quadros e volume em -14 LUFS (`scripts/qa.py`, `scripts/finish.py`) | local |
 
-Não precisa de chave de API nem de serviço pago. Os modelos e o navegador headless são baixados uma vez das
+Feita para caber em qualquer plano do Claude, não só no Max: o trabalho pesado roda no seu computador e não gasta tokens, e a skill não abre subagentes a menos que você peça. Não precisa de chave de API nem de serviço pago. Os modelos e o navegador headless são baixados uma vez das
 fontes públicas listadas em `references/setup.md`.
 
 ## Formatos
