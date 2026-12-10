@@ -1,0 +1,287 @@
+{
+ "meta": {
+  "title": "Você não está atrasado",
+  "lang": "pt-BR",
+  "format": "quote-motivational",
+  "handle": "@um.por.dia"
+ },
+ "theme": {
+  "bg": "#0A0A0F",
+  "fg": "#F5EFE6",
+  "accent": "#E8C27A",
+  "accent2": "#8E7CC3",
+  "muted": "#9A948A",
+  "font": "Inter",
+  "fontDisplay": "DM Serif Display",
+  "captionFont": "Inter",
+  "grade": "warm"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "duration": 3.6,
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#0A0A0F",
+     "#1B1326",
+     "#2A1B2E"
+    ],
+    "angle": 200
+   },
+   "layers": [
+    {
+     "type": "title",
+     "text": "Você não está atrasado.",
+     "highlight": [
+      "atrasado."
+     ],
+     "size": 136,
+     "y": 760,
+     "upper": false,
+     "anim": "blur-in",
+     "maxWidth": 860
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "duration": 5.6,
+   "transitionIn": "blur",
+   "transitionFrames": 18,
+   "background": {
+    "type": "spotlight",
+    "color": "#0A0A0F",
+    "light": "#E8C27A30"
+   },
+   "layers": [
+    {
+     "type": "quote",
+     "text": "Quem não desiste chega no próprio tempo.",
+     "author": "Mara Teixeira",
+     "size": 96,
+     "y": 740,
+     "anim": "blur-in"
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "duration": 5.0,
+   "transitionIn": "blur",
+   "transitionFrames": 18,
+   "background": {
+    "type": "mesh",
+    "colors": [
+     "#2A1B4D",
+     "#4A2F1B",
+     "#14213D",
+     "#2A1B4D"
+    ],
+    "speed": 0.25
+   },
+   "layers": [
+    {
+     "type": "title",
+     "text": "Só compare com quem você era ontem.",
+     "highlight": [
+      "ontem."
+     ],
+     "size": 104,
+     "y": 760,
+     "upper": false,
+     "anim": "marker",
+     "maxWidth": 860
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "duration": 4.4,
+   "transitionIn": "blur",
+   "transitionFrames": 18,
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#0A0A0F",
+     "#1B1326",
+     "#2A1B2E"
+    ],
+    "angle": 160
+   },
+   "layers": [
+    {
+     "type": "title",
+     "text": "Salva pra reler.",
+     "size": 112,
+     "y": 640,
+     "upper": false,
+     "color": "#E8C27A",
+     "anim": "blur-in"
+    },
+    {
+     "type": "text",
+     "text": "um pensamento por dia",
+     "size": 48,
+     "y": 810,
+     "color": "#9A948A",
+     "weight": 500,
+     "at": 0.8,
+     "anim": "fade"
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "preset": "minimal",
+  "y": 1190,
+  "size": 54,
+  "maxWords": 5,
+  "upper": false,
+  "color": "#F5EFE6",
+  "activeColor": "#E8C27A",
+  "hideDuring": [
+   [
+    0,
+    14.2
+   ]
+  ],
+  "words": [
+   {
+    "text": "Você",
+    "start": 0.3,
+    "end": 0.68
+   },
+   {
+    "text": "não",
+    "start": 0.71,
+    "end": 1.02
+   },
+   {
+    "text": "está",
+    "start": 1.05,
+    "end": 1.42
+   },
+   {
+    "text": "atrasado.",
+    "start": 1.45,
+    "end": 2.17
+   },
+   {
+    "text": "Quem",
+    "start": 4.2,
+    "end": 4.57
+   },
+   {
+    "text": "não",
+    "start": 4.6,
+    "end": 4.9
+   },
+   {
+    "text": "desiste",
+    "start": 4.93,
+    "end": 5.5
+   },
+   {
+    "text": "chega",
+    "start": 5.53,
+    "end": 5.97
+   },
+   {
+    "text": "no",
+    "start": 6.0,
+    "end": 6.24
+   },
+   {
+    "text": "próprio",
+    "start": 6.27,
+    "end": 6.84
+   },
+   {
+    "text": "tempo.",
+    "start": 6.87,
+    "end": 7.37
+   },
+   {
+    "text": "Só",
+    "start": 9.6,
+    "end": 9.89
+   },
+   {
+    "text": "compare",
+    "start": 9.92,
+    "end": 10.6
+   },
+   {
+    "text": "com",
+    "start": 10.63,
+    "end": 10.99
+   },
+   {
+    "text": "quem",
+    "start": 11.02,
+    "end": 11.47
+   },
+   {
+    "text": "você",
+    "start": 11.5,
+    "end": 11.94
+   },
+   {
+    "text": "era",
+    "start": 11.97,
+    "end": 12.34
+   },
+   {
+    "text": "ontem.",
+    "start": 12.37,
+    "end": 12.97
+   },
+   {
+    "text": "Salva",
+    "start": 14.4,
+    "end": 14.85
+   },
+   {
+    "text": "pra",
+    "start": 14.88,
+    "end": 15.18
+   },
+   {
+    "text": "reler",
+    "start": 15.21,
+    "end": 15.66
+   },
+   {
+    "text": "quando",
+    "start": 15.69,
+    "end": 16.2
+   },
+   {
+    "text": "achar",
+    "start": 16.23,
+    "end": 16.68
+   },
+   {
+    "text": "que",
+    "start": 16.71,
+    "end": 17.02
+   },
+   {
+    "text": "está",
+    "start": 17.05,
+    "end": 17.42
+   },
+   {
+    "text": "atrasado.",
+    "start": 17.45,
+    "end": 18.17
+   }
+  ]
+ },
+ "overlays": {
+  "progress": false,
+  "grain": 0.08,
+  "vignette": 0.55
+ }
+}
