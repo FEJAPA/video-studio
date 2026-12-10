@@ -1,0 +1,555 @@
+{
+  "meta": {
+    "title": "Top 3 habitos que roubam seu sono",
+    "lang": "pt-BR",
+    "format": "top-list"
+  },
+  "theme": {
+    "bg": "#0B0B10",
+    "accent": "#FFE14D",
+    "accent2": "#FF4D8D",
+    "fontDisplay": "Anton",
+    "font": "Inter",
+    "captionFont": "Montserrat"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "duration": 2.8,
+      "transitionIn": "cut",
+      "background": {
+        "type": "mesh",
+        "colors": [
+          "#1B1040",
+          "#0B0B10",
+          "#3A1060"
+        ]
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Top 3",
+          "color": "#FFE14D",
+          "textColor": "#111111",
+          "size": 44,
+          "y": 330,
+          "anim": "slam"
+        },
+        {
+          "type": "title",
+          "text": "3 hábitos que roubam seu sono",
+          "size": 124,
+          "highlight": [
+            "sono"
+          ],
+          "y": 640
+        },
+        {
+          "type": "emoji",
+          "char": "😴",
+          "size": 150,
+          "y": 920,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "id": "item-3",
+      "duration": 4.6,
+      "transitionIn": "whip-left",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#0B0B10",
+          "#1F1250"
+        ],
+        "angle": 160
+      },
+      "layers": [
+        {
+          "type": "counter",
+          "prefix": "#",
+          "from": 4,
+          "to": 3,
+          "countDur": 0.4,
+          "size": 240,
+          "color": "#FFE14D",
+          "y": 440
+        },
+        {
+          "type": "card",
+          "emoji": "☕",
+          "title": "Café depois das 16h",
+          "body": "A cafeína fica horas no corpo",
+          "w": 800,
+          "y": 790,
+          "at": 0.45,
+          "anim": "slide-up"
+        }
+      ]
+    },
+    {
+      "id": "item-2",
+      "duration": 4.6,
+      "transitionIn": "whip-left",
+      "background": {
+        "type": "grid",
+        "color": "#0B0B10",
+        "lineColor": "#241A44",
+        "size": 90,
+        "glow": "#6D4AFF"
+      },
+      "layers": [
+        {
+          "type": "counter",
+          "prefix": "#",
+          "from": 3,
+          "to": 2,
+          "countDur": 0.4,
+          "size": 240,
+          "color": "#FFE14D",
+          "y": 440
+        },
+        {
+          "type": "card",
+          "emoji": "📺",
+          "title": "Dormir com a TV ligada",
+          "body": "A luz engana o relógio do corpo",
+          "w": 800,
+          "y": 790,
+          "at": 0.45,
+          "anim": "slide-up"
+        }
+      ]
+    },
+    {
+      "id": "item-1",
+      "duration": 5.6,
+      "transitionIn": "flash",
+      "background": {
+        "type": "mesh",
+        "colors": [
+          "#3A0F2E",
+          "#0B0B10",
+          "#5A1040"
+        ]
+      },
+      "layers": [
+        {
+          "type": "counter",
+          "prefix": "#",
+          "from": 2,
+          "to": 1,
+          "countDur": 0.4,
+          "size": 300,
+          "color": "#FF4D8D",
+          "y": 470,
+          "label": "O PIOR DE TODOS"
+        },
+        {
+          "type": "card",
+          "emoji": "📱",
+          "title": "Celular na cama",
+          "body": "Tela e avisos mantêm o cérebro em alerta",
+          "w": 800,
+          "y": 850,
+          "at": 0.45,
+          "anim": "slide-up",
+          "fill": "rgba(255,77,141,0.18)",
+          "border": "#FF4D8D"
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "duration": 3.4,
+      "transitionIn": "zoom-punch",
+      "background": {
+        "type": "dots",
+        "color": "#0B0B10",
+        "dotColor": "#2A2150",
+        "size": 56
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Ranking",
+          "color": "#FF4D8D",
+          "size": 40,
+          "y": 400
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "items": [
+            "Café à tarde",
+            "TV ligada",
+            "Celular na cama"
+          ],
+          "size": 72,
+          "width": 760,
+          "stagger": 0.4,
+          "x": 560,
+          "y": 720,
+          "start": 3,
+          "step": -1
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "duration": 2.4,
+      "transitionIn": "whip-up",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#0B0B10",
+          "#2A1050"
+        ]
+      },
+      "layers": [
+        {
+          "type": "cta",
+          "text": "Qual você faz?",
+          "icon": "chat",
+          "sub": "Comenta o número",
+          "y": 760
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "preset": "karaoke-pop",
+    "y": 1180,
+    "maxWords": 3,
+    "keywords": [
+      "sono",
+      "pior",
+      "cafeína",
+      "celular",
+      "tv"
+    ],
+    "hideDuring": [
+      [
+        0,
+        2.8
+      ],
+      [
+        21.0,
+        23.4
+      ]
+    ],
+    "words": [
+      {
+        "text": "Três",
+        "start": 0.1,
+        "end": 0.42
+      },
+      {
+        "text": "hábitos",
+        "start": 0.44,
+        "end": 0.94
+      },
+      {
+        "text": "que",
+        "start": 0.96,
+        "end": 1.23
+      },
+      {
+        "text": "roubam",
+        "start": 1.25,
+        "end": 1.69
+      },
+      {
+        "text": "seu",
+        "start": 1.71,
+        "end": 1.98
+      },
+      {
+        "text": "sono.",
+        "start": 2.0,
+        "end": 2.38
+      },
+      {
+        "text": "Três:",
+        "start": 3.0,
+        "end": 3.35
+      },
+      {
+        "text": "café",
+        "start": 3.37,
+        "end": 3.67
+      },
+      {
+        "text": "depois",
+        "start": 3.69,
+        "end": 4.09
+      },
+      {
+        "text": "das",
+        "start": 4.11,
+        "end": 4.35
+      },
+      {
+        "text": "quatro.",
+        "start": 4.37,
+        "end": 4.83
+      },
+      {
+        "text": "A",
+        "start": 4.85,
+        "end": 4.99
+      },
+      {
+        "text": "cafeína",
+        "start": 5.01,
+        "end": 5.46
+      },
+      {
+        "text": "fica",
+        "start": 5.48,
+        "end": 5.78
+      },
+      {
+        "text": "horas",
+        "start": 5.8,
+        "end": 6.15
+      },
+      {
+        "text": "no",
+        "start": 6.17,
+        "end": 6.36
+      },
+      {
+        "text": "corpo.",
+        "start": 6.38,
+        "end": 6.78
+      },
+      {
+        "text": "Dois:",
+        "start": 7.6,
+        "end": 7.95
+      },
+      {
+        "text": "dormir",
+        "start": 7.97,
+        "end": 8.37
+      },
+      {
+        "text": "com",
+        "start": 8.39,
+        "end": 8.63
+      },
+      {
+        "text": "a",
+        "start": 8.65,
+        "end": 8.79
+      },
+      {
+        "text": "TV",
+        "start": 8.81,
+        "end": 9.0
+      },
+      {
+        "text": "ligada.",
+        "start": 9.02,
+        "end": 9.47
+      },
+      {
+        "text": "A",
+        "start": 9.49,
+        "end": 9.63
+      },
+      {
+        "text": "luz",
+        "start": 9.65,
+        "end": 9.9
+      },
+      {
+        "text": "engana",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "text": "o",
+        "start": 10.34,
+        "end": 10.47
+      },
+      {
+        "text": "relógio",
+        "start": 10.49,
+        "end": 10.95
+      },
+      {
+        "text": "do",
+        "start": 10.97,
+        "end": 11.16
+      },
+      {
+        "text": "corpo.",
+        "start": 11.18,
+        "end": 11.58
+      },
+      {
+        "text": "O",
+        "start": 12.3,
+        "end": 12.45
+      },
+      {
+        "text": "pior:",
+        "start": 12.47,
+        "end": 12.85
+      },
+      {
+        "text": "celular",
+        "start": 12.87,
+        "end": 13.37
+      },
+      {
+        "text": "na",
+        "start": 13.39,
+        "end": 13.6
+      },
+      {
+        "text": "cama.",
+        "start": 13.62,
+        "end": 14.0
+      },
+      {
+        "text": "A",
+        "start": 14.02,
+        "end": 14.18
+      },
+      {
+        "text": "tela",
+        "start": 14.2,
+        "end": 14.52
+      },
+      {
+        "text": "e",
+        "start": 14.54,
+        "end": 14.69
+      },
+      {
+        "text": "os",
+        "start": 14.71,
+        "end": 14.92
+      },
+      {
+        "text": "avisos",
+        "start": 14.94,
+        "end": 15.38
+      },
+      {
+        "text": "mantêm",
+        "start": 15.4,
+        "end": 15.84
+      },
+      {
+        "text": "o",
+        "start": 15.86,
+        "end": 16.02
+      },
+      {
+        "text": "cérebro",
+        "start": 16.04,
+        "end": 16.53
+      },
+      {
+        "text": "em",
+        "start": 16.55,
+        "end": 16.76
+      },
+      {
+        "text": "alerta.",
+        "start": 16.78,
+        "end": 17.28
+      },
+      {
+        "text": "Esse",
+        "start": 17.9,
+        "end": 18.31
+      },
+      {
+        "text": "é",
+        "start": 18.33,
+        "end": 18.53
+      },
+      {
+        "text": "o",
+        "start": 18.55,
+        "end": 18.74
+      },
+      {
+        "text": "ranking",
+        "start": 18.76,
+        "end": 19.39
+      },
+      {
+        "text": "completo.",
+        "start": 19.41,
+        "end": 20.18
+      },
+      {
+        "text": "Qual",
+        "start": 21.2,
+        "end": 21.46
+      },
+      {
+        "text": "você",
+        "start": 21.48,
+        "end": 21.73
+      },
+      {
+        "text": "faz?",
+        "start": 21.75,
+        "end": 22.01
+      },
+      {
+        "text": "Comenta",
+        "start": 22.03,
+        "end": 22.43
+      },
+      {
+        "text": "o",
+        "start": 22.45,
+        "end": 22.56
+      },
+      {
+        "text": "número.",
+        "start": 22.58,
+        "end": 22.98
+      }
+    ]
+  },
+  "effects": [
+    {
+      "type": "rgb-split",
+      "at": 0.2,
+      "dur": 0.4
+    },
+    {
+      "type": "flash",
+      "at": 12.0,
+      "dur": 0.2,
+      "color": "#FF4D8D"
+    },
+    {
+      "type": "shake",
+      "at": 12.1,
+      "dur": 0.4,
+      "intensity": 12
+    },
+    {
+      "type": "zoom",
+      "at": 12.1,
+      "dur": 0.5,
+      "scale": 1.08
+    }
+  ],
+  "overlays": {
+    "progress": true,
+    "grain": 0.05,
+    "vignette": 0.3
+  }
+}
