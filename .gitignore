@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.remotion/
+node_modules/
+formats/*/example/qa/
+*.mp4
+*.wav
+*.filter.txt
+.DS_Store
+Thumbs.db

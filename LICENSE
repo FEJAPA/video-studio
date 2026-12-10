@@ -1,0 +1,36 @@
+Video Studio - Licença de Todos os Direitos Reservados
+
+Copyright (c) 2026 FEJAPA. Todos os direitos reservados.
+
+Este repositório (o "Software") é público para que possa ser lido. Ele não é
+código aberto. Torná-lo público não concede nenhuma licença além da descrita abaixo.
+
+1. Permitido sem pedir: ver o código-fonte no site onde ele está hospedado e
+   fazer o fork que os termos de serviço da própria plataforma permitem dentro
+   dela.
+
+2. Proibido sem permissão prévia e por escrito do titular dos direitos:
+   a. usar, executar ou instalar o Software, no todo ou em parte, inclusive como
+      skill, plugin ou agente de qualquer assistente de IA;
+   b. copiar, modificar, traduzir ou criar obras derivadas, inclusive reaproveitar
+      em outro lugar os formatos, guias, prompts, scripts ou o código do motor;
+   c. distribuir, publicar, sublicenciar, vender ou hospedar o Software ou
+      qualquer obra derivada;
+   d. usar o Software, ou vídeos produzidos com ele, para qualquer fim comercial;
+   e. usar o Software ou seu conteúdo para treinar ou avaliar modelos de
+      aprendizado de máquina.
+
+3. A permissão é pedida abrindo uma issue neste repositório. Ela só vale se for
+   concedida por escrito pelo titular dos direitos, no escopo descrito nela, e
+   pode ser limitada ou revogada para usos futuros.
+
+4. Componentes de terceiros que o Software baixa ou dos quais depende (por
+   exemplo Remotion, PyTorch, faster-whisper, Kokoro, vozes do Piper e Google
+   Fonts) não fazem parte desta licença. Eles seguem as próprias licenças, e quem
+   receber permissão para usar o Software também precisa cumpri-las.
+
+5. O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIA DE
+   QUALQUER TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, SEM LIMITAÇÃO, GARANTIAS DE
+   COMERCIALIZAÇÃO, ADEQUAÇÃO A UM FIM ESPECÍFICO E NÃO VIOLAÇÃO. EM NENHUMA
+   HIPÓTESE O TITULAR DOS DIREITOS SERÁ RESPONSÁVEL POR QUALQUER REIVINDICAÇÃO,
+   DANO OU OUTRA RESPONSABILIDADE DECORRENTE DO SOFTWARE OU DO SEU USO.
