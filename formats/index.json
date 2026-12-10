@@ -1,0 +1,504 @@
+[
+  {
+    "name": "AI Tool Demo",
+    "slug": "ai-tool-demo",
+    "input": "none",
+    "durations": [
+      15,
+      30,
+      45
+    ],
+    "keywords": [
+      "ia",
+      "prompt",
+      "chatgpt-style",
+      "ferramenta de ia",
+      "truque",
+      "automação",
+      "produtividade",
+      "ai tool",
+      "prompt trick",
+      "workflow",
+      "demo",
+      "tutorial de ia"
+    ],
+    "best_for": [
+      "one AI tool or prompt that produces a visible result",
+      "productivity hacks",
+      "do X in N seconds claims",
+      "prompt libraries",
+      "workflow automation",
+      "tech and dev audiences"
+    ],
+    "avoid_for": [
+      "opinion or news about AI without a concrete output",
+      "tools that need a long setup",
+      "emotional storytelling",
+      "anything where the result cannot be shown in one screen"
+    ],
+    "caption_preset": "neon",
+    "music_mood": "tech",
+    "pairs_with": [
+      "tutorial-screen",
+      "top-list",
+      "myth-vs-fact",
+      "fact-bomb"
+    ],
+    "guide": "formats/ai-tool-demo/GUIDE.md",
+    "preview": "formats/ai-tool-demo/preview.png"
+  },
+  {
+    "name": "Data Story",
+    "slug": "data-story",
+    "input": "none",
+    "durations": [
+      15,
+      30,
+      45
+    ],
+    "keywords": [
+      "estatística",
+      "dado",
+      "número",
+      "gráfico",
+      "tendência",
+      "pesquisa",
+      "dados",
+      "infográfico",
+      "stat",
+      "data",
+      "chart",
+      "trend",
+      "statistic",
+      "explainer"
+    ],
+    "best_for": [
+      "one striking statistic",
+      "a trend with a clear before/after",
+      "money and time costs",
+      "what the numbers say explainers",
+      "finance",
+      "health",
+      "tech and economy topics"
+    ],
+    "avoid_for": [
+      "claims without a source",
+      "many unrelated numbers",
+      "opinion pieces",
+      "emotional storytelling",
+      "anything where the number is not surprising or personal"
+    ],
+    "caption_preset": "keyword-pop",
+    "music_mood": "tech",
+    "pairs_with": [
+      "fact-bomb",
+      "myth-vs-fact",
+      "top-list",
+      "talking-head-captions"
+    ],
+    "guide": "formats/data-story/GUIDE.md",
+    "preview": "formats/data-story/preview.png"
+  },
+  {
+    "name": "Fact Bomb",
+    "slug": "fact-bomb",
+    "input": "none",
+    "durations": [
+      15,
+      30,
+      45
+    ],
+    "keywords": [
+      "você sabia",
+      "did you know",
+      "curiosidades",
+      "fatos",
+      "fato chocante",
+      "shocking fact",
+      "número absurdo",
+      "trivia",
+      "ciência",
+      "facts"
+    ],
+    "best_for": [
+      "curiosidades de ciência",
+      "natureza",
+      "espaço",
+      "corpo humano",
+      "história",
+      "números que surpreendem",
+      "canais de fatos diários"
+    ],
+    "avoid_for": [
+      "temas que exigem nuance ou fonte longa (saúde",
+      "finanças",
+      "política)",
+      "conteúdo sem número ou contraste concreto",
+      "tutorial"
+    ],
+    "caption_preset": "keyword-pop",
+    "music_mood": "tech",
+    "pairs_with": [
+      "top-list",
+      "quiz-challenge",
+      "myth-vs-fact"
+    ],
+    "guide": "formats/fact-bomb/GUIDE.md",
+    "preview": "formats/fact-bomb/preview.png"
+  },
+  {
+    "name": "Myth vs Fact",
+    "slug": "myth-vs-fact",
+    "input": "none",
+    "durations": [
+      15,
+      30,
+      45
+    ],
+    "keywords": [
+      "mito ou verdade",
+      "mito vs fato",
+      "myth vs fact",
+      "versus",
+      "antes e depois",
+      "before after",
+      "isso ou aquilo",
+      "comparação",
+      "errado vs certo",
+      "debunk"
+    ],
+    "best_for": [
+      "desmentir crenças populares",
+      "comparações isso vs aquilo",
+      "antes e depois",
+      "erro vs acerto",
+      "escolhas entre duas opções",
+      "saúde e hábitos (com fonte)",
+      "tecnologia e finanças básicas"
+    ],
+    "avoid_for": [
+      "temas onde a verdade é \"depende\" sem resposta curta",
+      "política e assuntos polarizados sem fonte",
+      "listas sem contraste (use top-list)"
+    ],
+    "caption_preset": "boxed-word",
+    "music_mood": "upbeat",
+    "pairs_with": [
+      "fact-bomb",
+      "quiz-challenge",
+      "top-list"
+    ],
+    "guide": "formats/myth-vs-fact/GUIDE.md",
+    "preview": "formats/myth-vs-fact/preview.png"
+  },
+  {
+    "name": "Product Showcase",
+    "slug": "product-showcase",
+    "input": "both",
+    "durations": [
+      15,
+      30,
+      45
+    ],
+    "keywords": [
+      "lançamento",
+      "produto",
+      "app",
+      "promo",
+      "oferta",
+      "divulgação",
+      "novidade",
+      "anúncio",
+      "product launch",
+      "app promo",
+      "showcase",
+      "ad",
+      "offer",
+      "features"
+    ],
+    "best_for": [
+      "app or product launches",
+      "feature announcements",
+      "small-business promos",
+      "ads with an offer",
+      "waitlist and download pushes"
+    ],
+    "avoid_for": [
+      "educational content with no product",
+      "products you cannot show in 3 features",
+      "comparison reviews (use versus)",
+      "claims you cannot back with real social proof"
+    ],
+    "caption_preset": "boxed-word",
+    "music_mood": "upbeat",
+    "pairs_with": [
+      "top-list",
+      "tutorial-screen",
+      "fact-bomb",
+      "storytime-pov"
+    ],
+    "guide": "formats/product-showcase/GUIDE.md",
+    "preview": "formats/product-showcase/preview.png"
+  },
+  {
+    "name": "Quiz Challenge",
+    "slug": "quiz-challenge",
+    "input": "none",
+    "durations": [
+      15,
+      20,
+      30
+    ],
+    "keywords": [
+      "quiz",
+      "desafio",
+      "adivinha",
+      "você acerta",
+      "pergunta",
+      "trivia",
+      "challenge",
+      "guess",
+      "teste",
+      "comente sua resposta"
+    ],
+    "best_for": [
+      "gerar comentários",
+      "engajamento e alcance",
+      "curiosidades em formato de pergunta",
+      "desafios de lógica ou cultura geral",
+      "séries diárias",
+      "conteúdo de comunidade"
+    ],
+    "avoid_for": [
+      "ensinar passo a passo",
+      "assuntos sensíveis",
+      "perguntas sem resposta objetiva",
+      "perguntas que o viewer resolve em 1 s (sem tensão) ou que precisam de lápis e papel"
+    ],
+    "caption_preset": "bounce",
+    "music_mood": "upbeat",
+    "pairs_with": [
+      "fact-bomb",
+      "myth-vs-fact",
+      "top-list"
+    ],
+    "guide": "formats/quiz-challenge/GUIDE.md",
+    "preview": "formats/quiz-challenge/preview.png"
+  },
+  {
+    "name": "Quote and Mindset Reel",
+    "slug": "quote-motivational",
+    "input": "none",
+    "durations": [
+      15,
+      20,
+      30
+    ],
+    "keywords": [
+      "frase",
+      "citação",
+      "motivação",
+      "mindset",
+      "reflexão",
+      "disciplina",
+      "constância",
+      "quote",
+      "motivational",
+      "mindset",
+      "inspiration",
+      "stoic"
+    ],
+    "best_for": [
+      "a single idea worth rereading",
+      "mindset and discipline",
+      "calm or dramatic reflection",
+      "daily-post accounts",
+      "save-and-share content"
+    ],
+    "avoid_for": [
+      "tutorials",
+      "product promos",
+      "news",
+      "anything needing a proof or step list",
+      "quotes you cannot attribute or that are not original"
+    ],
+    "caption_preset": "minimal",
+    "music_mood": "chill",
+    "pairs_with": [
+      "fact-bomb",
+      "storytime-pov",
+      "talking-head-captions"
+    ],
+    "guide": "formats/quote-motivational/GUIDE.md",
+    "preview": "formats/quote-motivational/preview.png"
+  },
+  {
+    "name": "Storytime / POV",
+    "slug": "storytime-pov",
+    "input": "both",
+    "durations": [
+      30,
+      45,
+      60
+    ],
+    "keywords": [
+      "storytime",
+      "POV",
+      "história",
+      "narrativa",
+      "mistério",
+      "plot twist",
+      "open loop",
+      "creepypasta curta",
+      "relato",
+      "story"
+    ],
+    "best_for": [
+      "first-person stories",
+      "mystery and suspense",
+      "POV: scenarios",
+      "anecdotes with a twist",
+      "brand-safe fiction",
+      "histórias curtas narradas"
+    ],
+    "avoid_for": [
+      "step-by-step teaching (use tutorial-screen)",
+      "data-heavy explainers",
+      "stories with no real twist or payoff"
+    ],
+    "caption_preset": "minimal",
+    "music_mood": "mystery",
+    "pairs_with": [
+      "talking-head-captions"
+    ],
+    "guide": "formats/storytime-pov/GUIDE.md",
+    "preview": "formats/storytime-pov/preview.png"
+  },
+  {
+    "name": "Talking Head + Captions",
+    "slug": "talking-head-captions",
+    "input": "footage",
+    "durations": [
+      15,
+      30,
+      45
+    ],
+    "keywords": [
+      "talking head",
+      "face to camera",
+      "jump cut",
+      "legenda karaoke",
+      "corte seco",
+      "punch-in",
+      "rosto na câmera",
+      "creator",
+      "opinião",
+      "dica falada"
+    ],
+    "best_for": [
+      "opinion",
+      "quick tips",
+      "personal brand",
+      "explainers by the creator",
+      "3 erros lists",
+      "reactions to a fact"
+    ],
+    "avoid_for": [
+      "screen-only demos (use tutorial-screen)",
+      "long narrative with no face (use storytime-pov)",
+      "clips with bad audio that cannot be cleaned"
+    ],
+    "caption_preset": "karaoke-pop",
+    "music_mood": "upbeat",
+    "pairs_with": [
+      "tutorial-screen",
+      "storytime-pov"
+    ],
+    "guide": "formats/talking-head-captions/GUIDE.md",
+    "preview": "formats/talking-head-captions/preview.png"
+  },
+  {
+    "name": "Top List",
+    "slug": "top-list",
+    "input": "none",
+    "durations": [
+      15,
+      30,
+      45
+    ],
+    "keywords": [
+      "top 3",
+      "top 5",
+      "ranking",
+      "contagem regressiva",
+      "countdown",
+      "lista",
+      "N coisas",
+      "things you didn't know",
+      "numbered list"
+    ],
+    "best_for": [
+      "curiosidades",
+      "dicas rápidas",
+      "erros comuns",
+      "ranking de hábitos",
+      "produtos ou ferramentas em lista",
+      "conteúdo educativo sem filmagem"
+    ],
+    "avoid_for": [
+      "passo a passo com demonstração (use tutorial com footage)",
+      "histórias com arco emocional",
+      "temas com um único argumento"
+    ],
+    "caption_preset": "karaoke-pop",
+    "music_mood": "hype",
+    "pairs_with": [
+      "fact-bomb",
+      "myth-vs-fact",
+      "quiz-challenge"
+    ],
+    "guide": "formats/top-list/GUIDE.md",
+    "preview": "formats/top-list/preview.png"
+  },
+  {
+    "name": "Tutorial Screen (step by step)",
+    "slug": "tutorial-screen",
+    "input": "both",
+    "durations": [
+      30,
+      45,
+      60
+    ],
+    "keywords": [
+      "tutorial",
+      "passo a passo",
+      "como fazer",
+      "how to",
+      "screen recording",
+      "gravação de tela",
+      "tela",
+      "3 passos",
+      "dica",
+      "workflow"
+    ],
+    "best_for": [
+      "software/app how-tos",
+      "AI prompt tips",
+      "settings and shortcuts",
+      "workflows with 3-5 steps",
+      "save this content"
+    ],
+    "avoid_for": [
+      "opinion or personality content (use talking-head-captions)",
+      "emotional stories (use storytime-pov)",
+      "tasks that need more than 5 steps"
+    ],
+    "caption_preset": "boxed-word",
+    "music_mood": "tech",
+    "pairs_with": [
+      "talking-head-captions"
+    ],
+    "guide": "formats/tutorial-screen/GUIDE.md",
+    "preview": "formats/tutorial-screen/preview.png"
+  }
+]
