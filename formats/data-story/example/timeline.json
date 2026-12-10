@@ -1,0 +1,594 @@
+{
+ "meta": {
+  "title": "R$ 2.568 por ano",
+  "lang": "pt-BR",
+  "format": "data-story",
+  "handle": "@contas.claras"
+ },
+ "theme": {
+  "bg": "#0B1220",
+  "fg": "#FFFFFF",
+  "accent": "#FFC857",
+  "accent2": "#3DDCFF",
+  "muted": "#9FB0D0",
+  "font": "Inter",
+  "fontDisplay": "Anton",
+  "captionFont": "Montserrat"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "duration": 3.4,
+   "background": {
+    "type": "grid",
+    "color": "#0B1220",
+    "lineColor": "rgba(61,220,255,0.08)",
+    "size": 96,
+    "glow": "#FFC85733"
+   },
+   "layers": [
+    {
+     "type": "title",
+     "text": "Você paga e nem usa",
+     "highlight": [
+      "nem",
+      "usa"
+     ],
+     "size": 110,
+     "y": 400
+    },
+    {
+     "type": "counter",
+     "prefix": "R$ ",
+     "to": 2568,
+     "countDur": 1.6,
+     "size": 210,
+     "label": "por ano",
+     "y": 760
+    },
+    {
+     "type": "badge",
+     "text": "Fonte: Painel Contas Claras, 2026",
+     "color": "#1C2740",
+     "textColor": "#9FB0D0",
+     "size": 28,
+     "y": 1385,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "bars",
+   "duration": 4.6,
+   "transitionIn": "zoom-punch",
+   "transitionFrames": 8,
+   "background": {
+    "type": "dots",
+    "color": "#0B1220",
+    "dotColor": "rgba(255,255,255,0.10)"
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Assinaturas por pessoa",
+     "size": 62,
+     "y": 340,
+     "weight": 800
+    },
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "Pagas",
+       "value": 6,
+       "color": "#3DDCFF"
+      },
+      {
+       "label": "Usadas no mês",
+       "value": 2,
+       "color": "#FFC857"
+      }
+     ],
+     "max": 6,
+     "width": 860,
+     "y": 700,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "duration": 4.6,
+   "transitionIn": "slide-left",
+   "transitionFrames": 8,
+   "background": {
+    "type": "spotlight",
+    "color": "#0B1220",
+    "light": "#3DDCFF33"
+   },
+   "layers": [
+    {
+     "type": "ring",
+     "value": 67,
+     "label": "esquecem de cancelar",
+     "size": 560,
+     "color": "#FFC857",
+     "y": 620,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Fonte: Painel Contas Claras, 2026",
+     "color": "#1C2740",
+     "textColor": "#9FB0D0",
+     "size": 28,
+     "y": 1385,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "context",
+   "duration": 4.6,
+   "transitionIn": "whip-up",
+   "transitionFrames": 8,
+   "background": {
+    "type": "grid",
+    "color": "#0B1220",
+    "lineColor": "rgba(255,200,87,0.07)",
+    "size": 96,
+    "glow": "#3DDCFF2A"
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Faz a conta:",
+     "size": 72,
+     "y": 380,
+     "weight": 800
+    },
+    {
+     "type": "counter",
+     "prefix": "R$ ",
+     "to": 12840,
+     "countDur": 1.8,
+     "size": 190,
+     "label": "em cinco anos",
+     "y": 700,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "means",
+   "duration": 5.2,
+   "transitionIn": "slide-up",
+   "transitionFrames": 8,
+   "background": {
+    "type": "dots",
+    "color": "#0B1220",
+    "dotColor": "rgba(255,255,255,0.10)"
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "O que isso significa",
+     "color": "#3DDCFF",
+     "textColor": "#0B1220",
+     "y": 330
+    },
+    {
+     "type": "list",
+     "items": [
+      "Liste o que você assina",
+      "Corte o parado há 30 dias",
+      "Revise 1 vez por mês"
+     ],
+     "style": "check",
+     "size": 50,
+     "width": 860,
+     "stagger": 0.9,
+     "y": 660,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "duration": 4.0,
+   "transitionIn": "flash",
+   "transitionFrames": 6,
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#0B1220",
+     "#1B2A52"
+    ],
+    "angle": 180
+   },
+   "layers": [
+    {
+     "type": "title",
+     "text": "Qual você cancela hoje?",
+     "highlight": [
+      "cancela"
+     ],
+     "size": 104,
+     "y": 480
+    },
+    {
+     "type": "cta",
+     "text": "Comenta aqui",
+     "icon": "chat",
+     "sub": "Salva pra revisar as suas",
+     "y": 830,
+     "at": 0.4
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "preset": "keyword-pop",
+  "y": 1190,
+  "size": 72,
+  "maxWords": 3,
+  "keywords": [
+   "reais",
+   "seis",
+   "duas",
+   "três",
+   "cancelar",
+   "cancela",
+   "conta",
+   "mil"
+  ],
+  "words": [
+   {
+    "text": "Dois",
+    "start": 0.15,
+    "end": 0.43
+   },
+   {
+    "text": "mil",
+    "start": 0.46,
+    "end": 0.7
+   },
+   {
+    "text": "e",
+    "start": 0.73,
+    "end": 0.85
+   },
+   {
+    "text": "quinhentos",
+    "start": 0.89,
+    "end": 1.49
+   },
+   {
+    "text": "reais",
+    "start": 1.52,
+    "end": 1.85
+   },
+   {
+    "text": "por",
+    "start": 1.88,
+    "end": 2.12
+   },
+   {
+    "text": "ano,",
+    "start": 2.15,
+    "end": 2.43
+   },
+   {
+    "text": "jogados",
+    "start": 2.46,
+    "end": 2.9
+   },
+   {
+    "text": "fora.",
+    "start": 2.93,
+    "end": 3.27
+   },
+   {
+    "text": "Em",
+    "start": 3.6,
+    "end": 3.8
+   },
+   {
+    "text": "média,",
+    "start": 3.83,
+    "end": 4.25
+   },
+   {
+    "text": "são",
+    "start": 4.28,
+    "end": 4.53
+   },
+   {
+    "text": "seis",
+    "start": 4.56,
+    "end": 4.88
+   },
+   {
+    "text": "assinaturas",
+    "start": 4.91,
+    "end": 5.61
+   },
+   {
+    "text": "pagas",
+    "start": 5.64,
+    "end": 6.01
+   },
+   {
+    "text": "e",
+    "start": 6.04,
+    "end": 6.18
+   },
+   {
+    "text": "só",
+    "start": 6.21,
+    "end": 6.41
+   },
+   {
+    "text": "duas",
+    "start": 6.44,
+    "end": 6.75
+   },
+   {
+    "text": "usadas",
+    "start": 6.78,
+    "end": 7.2
+   },
+   {
+    "text": "no",
+    "start": 7.23,
+    "end": 7.43
+   },
+   {
+    "text": "mês.",
+    "start": 7.46,
+    "end": 7.77
+   },
+   {
+    "text": "Dois",
+    "start": 8.3,
+    "end": 8.6
+   },
+   {
+    "text": "em",
+    "start": 8.63,
+    "end": 8.82
+   },
+   {
+    "text": "cada",
+    "start": 8.85,
+    "end": 9.16
+   },
+   {
+    "text": "três",
+    "start": 9.19,
+    "end": 9.49
+   },
+   {
+    "text": "esquecem",
+    "start": 9.52,
+    "end": 10.04
+   },
+   {
+    "text": "de",
+    "start": 10.07,
+    "end": 10.26
+   },
+   {
+    "text": "cancelar",
+    "start": 10.29,
+    "end": 10.82
+   },
+   {
+    "text": "depois",
+    "start": 10.85,
+    "end": 11.26
+   },
+   {
+    "text": "do",
+    "start": 11.29,
+    "end": 11.48
+   },
+   {
+    "text": "teste",
+    "start": 11.51,
+    "end": 11.87
+   },
+   {
+    "text": "grátis.",
+    "start": 11.9,
+    "end": 12.37
+   },
+   {
+    "text": "Faz",
+    "start": 12.9,
+    "end": 13.19
+   },
+   {
+    "text": "a",
+    "start": 13.22,
+    "end": 13.37
+   },
+   {
+    "text": "conta:",
+    "start": 13.4,
+    "end": 13.88
+   },
+   {
+    "text": "em",
+    "start": 13.91,
+    "end": 14.13
+   },
+   {
+    "text": "cinco",
+    "start": 14.16,
+    "end": 14.57
+   },
+   {
+    "text": "anos,",
+    "start": 14.6,
+    "end": 15.01
+   },
+   {
+    "text": "isso",
+    "start": 15.04,
+    "end": 15.39
+   },
+   {
+    "text": "vira",
+    "start": 15.42,
+    "end": 15.77
+   },
+   {
+    "text": "doze",
+    "start": 15.8,
+    "end": 16.15
+   },
+   {
+    "text": "mil",
+    "start": 16.18,
+    "end": 16.47
+   },
+   {
+    "text": "reais.",
+    "start": 16.5,
+    "end": 16.97
+   },
+   {
+    "text": "Então",
+    "start": 17.5,
+    "end": 17.92
+   },
+   {
+    "text": "liste",
+    "start": 17.95,
+    "end": 18.37
+   },
+   {
+    "text": "tudo,",
+    "start": 18.4,
+    "end": 18.82
+   },
+   {
+    "text": "corte",
+    "start": 18.85,
+    "end": 19.27
+   },
+   {
+    "text": "o",
+    "start": 19.3,
+    "end": 19.47
+   },
+   {
+    "text": "que",
+    "start": 19.5,
+    "end": 19.79
+   },
+   {
+    "text": "está",
+    "start": 19.82,
+    "end": 20.17
+   },
+   {
+    "text": "parado",
+    "start": 20.2,
+    "end": 20.69
+   },
+   {
+    "text": "e",
+    "start": 20.72,
+    "end": 20.88
+   },
+   {
+    "text": "revise",
+    "start": 20.91,
+    "end": 21.4
+   },
+   {
+    "text": "todo",
+    "start": 21.43,
+    "end": 21.78
+   },
+   {
+    "text": "mês.",
+    "start": 21.81,
+    "end": 22.17
+   },
+   {
+    "text": "Qual",
+    "start": 22.5,
+    "end": 22.77
+   },
+   {
+    "text": "você",
+    "start": 22.8,
+    "end": 23.07
+   },
+   {
+    "text": "cancela",
+    "start": 23.1,
+    "end": 23.52
+   },
+   {
+    "text": "hoje?",
+    "start": 23.55,
+    "end": 23.87
+   },
+   {
+    "text": "Comenta",
+    "start": 23.9,
+    "end": 24.32
+   },
+   {
+    "text": "e",
+    "start": 24.35,
+    "end": 24.47
+   },
+   {
+    "text": "salva",
+    "start": 24.5,
+    "end": 24.82
+   },
+   {
+    "text": "pra",
+    "start": 24.85,
+    "end": 25.07
+   },
+   {
+    "text": "revisar",
+    "start": 25.1,
+    "end": 25.52
+   },
+   {
+    "text": "as",
+    "start": 25.55,
+    "end": 25.72
+   },
+   {
+    "text": "suas.",
+    "start": 25.75,
+    "end": 26.07
+   }
+  ]
+ },
+ "effects": [
+  {
+   "type": "flash",
+   "at": 12.8,
+   "dur": 0.12,
+   "color": "#FFC857"
+  }
+ ],
+ "overlays": {
+  "progress": {
+   "color": "#FFC857",
+   "position": "top"
+  },
+  "grain": 0.04,
+  "vignette": 0.3
+ }
+}
