@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "title": "3 mitos que voce ainda acredita",
+    "lang": "pt-BR",
+    "format": "myth-vs-fact"
+  },
+  "theme": {
+    "bg": "#0E1116",
+    "accent": "#FFD23F",
+    "accent2": "#2BD47D",
+    "fontDisplay": "Anton",
+    "font": "Inter",
+    "captionFont": "Montserrat"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "duration": 3.2,
+      "transitionIn": "cut",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#2A0F0F",
+          "#0E1116",
+          "#0F2A1A"
+        ],
+        "angle": 90
+      },
+      "layers": [
+        {
+          "type": "title",
+          "text": "Você acredita nisso?",
+          "size": 100,
+          "highlight": [
+            "nisso?"
+          ],
+          "y": 400
+        },
+        {
+          "type": "versus",
+          "left": "Mito",
+          "right": "Fato",
+          "leftColor": "#FF4D4D",
+          "rightColor": "#2BD47D",
+          "y": 800
+        }
+      ]
+    },
+    {
+      "id": "mito-1",
+      "duration": 4.8,
+      "transitionIn": "whip-left",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#0E1116",
+          "#171C28"
+        ],
+        "angle": 170
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Mito 1 de 3",
+          "color": "#FF4D4D",
+          "size": 38,
+          "y": 340
+        },
+        {
+          "type": "split",
+          "left": {
+            "label": "Mito",
+            "text": "Usamos só 10% do cérebro",
+            "strike": true
+          },
+          "right": {
+            "label": "Fato",
+            "text": "Usamos o cérebro todo"
+          },
+          "h": 520,
+          "y": 740
+        }
+      ]
+    },
+    {
+      "id": "mito-2",
+      "duration": 4.6,
+      "transitionIn": "slide-left",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#0E1116",
+          "#171C28"
+        ],
+        "angle": 170
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Mito 2 de 3",
+          "color": "#FF4D4D",
+          "size": 38,
+          "y": 340
+        },
+        {
+          "type": "split",
+          "left": {
+            "label": "Mito",
+            "text": "Estalar os dedos dá artrite",
+            "strike": true
+          },
+          "right": {
+            "label": "Fato",
+            "text": "Estudos não acharam ligação"
+          },
+          "h": 520,
+          "y": 740
+        }
+      ]
+    },
+    {
+      "id": "mito-3",
+      "duration": 4.8,
+      "transitionIn": "whip-left",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#0E1116",
+          "#171C28"
+        ],
+        "angle": 170
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Mito 3 de 3",
+          "color": "#FF4D4D",
+          "size": 38,
+          "y": 340
+        },
+        {
+          "type": "split",
+          "left": {
+            "label": "Mito",
+            "text": "Açúcar deixa criança agitada",
+            "strike": true
+          },
+          "right": {
+            "label": "Fato",
+            "text": "Testes controlados não mostram esse efeito"
+          },
+          "h": 520,
+          "y": 740,
+          "textSize": 44
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "duration": 3.0,
+      "transitionIn": "zoom-punch",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#0E1116",
+          "#171C28"
+        ],
+        "angle": 170
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Resumo",
+          "color": "#FFD23F",
+          "textColor": "#111111",
+          "size": 38,
+          "y": 300
+        },
+        {
+          "type": "list",
+          "items": [
+            "10% do cérebro",
+            "Cérebro inteiro",
+            "Estalar dá artrite",
+            "Sem ligação provada",
+            "Açúcar agita criança",
+            "Sem efeito provado"
+          ],
+          "marks": [
+            "cross",
+            "check",
+            "cross",
+            "check",
+            "cross",
+            "check"
+          ],
+          "size": 52,
+          "width": 680,
+          "stagger": 0.3,
+          "y": 620,
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "duration": 2.2,
+      "transitionIn": "flash",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#0E1116",
+          "#1B2236"
+        ]
+      },
+      "layers": [
+        {
+          "type": "cta",
+          "text": "Quantos você achava?",
+          "icon": "chat",
+          "sub": "Comenta o número",
+          "y": 760
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "preset": "boxed-word",
+    "y": 1180,
+    "maxWords": 3,
+    "keywords": [
+      "mito",
+      "fato"
+    ],
+    "hideDuring": [
+      [
+        20.8,
+        23.0
+      ]
+    ],
+    "words": [
+      {
+        "text": "Mito",
+        "start": 0.1,
+        "end": 0.36
+      },
+      {
+        "text": "ou",
+        "start": 0.38,
+        "end": 0.54
+      },
+      {
+        "text": "fato?",
+        "start": 0.56,
+        "end": 0.86
+      },
+      {
+        "text": "Três",
+        "start": 0.88,
+        "end": 1.14
+      },
+      {
+        "text": "coisas",
+        "start": 1.16,
+        "end": 1.5
+      },
+      {
+        "text": "que",
+        "start": 1.52,
+        "end": 1.73
+      },
+      {
+        "text": "você",
+        "start": 1.75,
+        "end": 2.01
+      },
+      {
+        "text": "acredita",
+        "start": 2.03,
+        "end": 2.47
+      },
+      {
+        "text": "errado.",
+        "start": 2.49,
+        "end": 2.88
+      },
+      {
+        "text": "Mito:",
+        "start": 3.5,
+        "end": 3.85
+      },
+      {
+        "text": "usamos",
+        "start": 3.87,
+        "end": 4.27
+      },
+      {
+        "text": "só",
+        "start": 4.29,
+        "end": 4.48
+      },
+      {
+        "text": "dez",
+        "start": 4.5,
+        "end": 4.74
+      },
+      {
+        "text": "por",
+        "start": 4.76,
+        "end": 5.0
+      },
+      {
+        "text": "cento",
+        "start": 5.02,
+        "end": 5.37
+      },
+      {
+        "text": "do",
+        "start": 5.39,
+        "end": 5.58
+      },
+      {
+        "text": "cérebro.",
+        "start": 5.6,
+        "end": 6.1
+      },
+      {
+        "text": "Fato:",
+        "start": 6.12,
+        "end": 6.47
+      },
+      {
+        "text": "usamos",
+        "start": 6.49,
+        "end": 6.88
+      },
+      {
+        "text": "o",
+        "start": 6.9,
+        "end": 7.04
+      },
+      {
+        "text": "cérebro",
+        "start": 7.06,
+        "end": 7.51
+      },
+      {
+        "text": "todo.",
+        "start": 7.53,
+        "end": 7.88
+      },
+      {
+        "text": "Mito:",
+        "start": 8.2,
+        "end": 8.53
+      },
+      {
+        "text": "estalar",
+        "start": 8.55,
+        "end": 8.99
+      },
+      {
+        "text": "os",
+        "start": 9.01,
+        "end": 9.19
+      },
+      {
+        "text": "dedos",
+        "start": 9.21,
+        "end": 9.55
+      },
+      {
+        "text": "dá",
+        "start": 9.57,
+        "end": 9.75
+      },
+      {
+        "text": "artrite.",
+        "start": 9.77,
+        "end": 10.26
+      },
+      {
+        "text": "Fato:",
+        "start": 10.28,
+        "end": 10.61
+      },
+      {
+        "text": "não",
+        "start": 10.63,
+        "end": 10.86
+      },
+      {
+        "text": "há",
+        "start": 10.88,
+        "end": 11.07
+      },
+      {
+        "text": "ligação",
+        "start": 11.09,
+        "end": 11.52
+      },
+      {
+        "text": "comprovada.",
+        "start": 11.54,
+        "end": 12.18
+      },
+      {
+        "text": "Mito:",
+        "start": 12.8,
+        "end": 13.14
+      },
+      {
+        "text": "açúcar",
+        "start": 13.16,
+        "end": 13.56
+      },
+      {
+        "text": "deixa",
+        "start": 13.58,
+        "end": 13.92
+      },
+      {
+        "text": "criança",
+        "start": 13.94,
+        "end": 14.38
+      },
+      {
+        "text": "agitada.",
+        "start": 14.4,
+        "end": 14.9
+      },
+      {
+        "text": "Fato:",
+        "start": 14.92,
+        "end": 15.26
+      },
+      {
+        "text": "testes",
+        "start": 15.28,
+        "end": 15.68
+      },
+      {
+        "text": "não",
+        "start": 15.7,
+        "end": 15.94
+      },
+      {
+        "text": "acharam",
+        "start": 15.96,
+        "end": 16.4
+      },
+      {
+        "text": "esse",
+        "start": 16.42,
+        "end": 16.71
+      },
+      {
+        "text": "efeito.",
+        "start": 16.73,
+        "end": 17.18
+      },
+      {
+        "text": "Mito,",
+        "start": 17.6,
+        "end": 17.91
+      },
+      {
+        "text": "mito",
+        "start": 17.93,
+        "end": 18.19
+      },
+      {
+        "text": "e",
+        "start": 18.21,
+        "end": 18.33
+      },
+      {
+        "text": "mito.",
+        "start": 18.35,
+        "end": 18.66
+      },
+      {
+        "text": "Quantos",
+        "start": 18.68,
+        "end": 19.09
+      },
+      {
+        "text": "você",
+        "start": 19.11,
+        "end": 19.37
+      },
+      {
+        "text": "acreditava?",
+        "start": 19.39,
+        "end": 19.98
+      },
+      {
+        "text": "Comenta",
+        "start": 20.9,
+        "end": 21.65
+      },
+      {
+        "text": "o",
+        "start": 21.67,
+        "end": 21.91
+      },
+      {
+        "text": "número.",
+        "start": 21.93,
+        "end": 22.68
+      }
+    ]
+  },
+  "effects": [
+    {
+      "type": "flash",
+      "at": 5.0,
+      "dur": 0.15,
+      "color": "#2BD47D"
+    },
+    {
+      "type": "flash",
+      "at": 9.7,
+      "dur": 0.15,
+      "color": "#2BD47D"
+    },
+    {
+      "type": "flash",
+      "at": 14.4,
+      "dur": 0.15,
+      "color": "#2BD47D"
+    }
+  ],
+  "overlays": {
+    "progress": true,
+    "grain": 0.04,
+    "vignette": 0.3
+  }
+}
