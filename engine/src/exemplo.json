@@ -1,0 +1,19 @@
+{
+  "meta": {"title": "Engine demo", "lang": "pt-BR", "format": "demo"},
+  "theme": {"accent": "#FFE14D", "accent2": "#FF4D8D", "fontDisplay": "Anton", "captionFont": "Montserrat"},
+  "scenes": [
+    {"id": "hook", "duration": 2.5, "transitionIn": "cut", "background": {"type": "mesh"},
+     "layers": [{"type": "title", "text": "Isso aqui foi feito por código", "highlight": ["código"], "y": 760, "size": 130}]},
+    {"id": "lista", "duration": 3.5, "transitionIn": "zoom-punch", "background": {"type": "grid"},
+     "layers": [{"type": "badge", "text": "3 motivos", "y": 420}, {"type": "list", "items": ["Legendas animadas", "Voz local", "Zero edição manual"], "y": 820}]},
+    {"id": "prompt", "duration": 4, "transitionIn": "whip-left", "background": {"type": "spotlight"},
+     "layers": [{"type": "prompt", "text": "Faz um vídeo viral sobre IA", "response": "Pronto. Roteiro, voz, legenda e cortes.", "y": 800}]},
+    {"id": "cta", "duration": 2.5, "transitionIn": "flash", "background": {"type": "gradient", "colors": ["#0B0B10", "#2A1050"]},
+     "layers": [{"type": "cta", "text": "Segue pra mais", "icon": "arrow-right", "y": 860}]}
+  ],
+  "captions": {"preset": "karaoke-pop", "keywords": ["código"], "words": [
+    {"text": "Isso", "start": 0.1, "end": 0.35}, {"text": "aqui", "start": 0.35, "end": 0.6}, {"text": "foi", "start": 0.6, "end": 0.8},
+    {"text": "feito", "start": 0.8, "end": 1.1}, {"text": "por", "start": 1.1, "end": 1.25}, {"text": "código.", "start": 1.25, "end": 1.8}
+  ]},
+  "overlays": {"progress": true, "grain": 0.06, "vignette": 0.35}
+}
