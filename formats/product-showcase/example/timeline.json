@@ -1,0 +1,586 @@
+{
+ "meta": {
+  "title": "Lume, o app que organiza seus gastos",
+  "lang": "pt-BR",
+  "format": "product-showcase",
+  "handle": "@lume.app"
+ },
+ "theme": {
+  "bg": "#0F0B1E",
+  "fg": "#FFFFFF",
+  "accent": "#B6FF3B",
+  "accent2": "#8B5CF6",
+  "muted": "#B9B3D6",
+  "font": "Poppins",
+  "fontDisplay": "Archivo Black",
+  "captionFont": "Poppins"
+ },
+ "scenes": [
+  {
+   "id": "problem",
+   "duration": 3.6,
+   "background": {
+    "type": "mesh",
+    "colors": [
+     "#3A1C71",
+     "#8B5CF6",
+     "#FF4D8D",
+     "#1A1040"
+    ],
+    "speed": 0.6
+   },
+   "layers": [
+    {
+     "type": "emoji",
+     "char": "💸",
+     "size": 170,
+     "y": 340,
+     "anim": "shake"
+    },
+    {
+     "type": "title",
+     "text": "Seu dinheiro some todo mês?",
+     "highlight": [
+      "some"
+     ],
+     "size": 112,
+     "y": 650,
+     "upper": false,
+     "anim": "slam"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "duration": 3.8,
+   "transitionIn": "flash",
+   "transitionFrames": 6,
+   "background": {
+    "type": "spotlight",
+    "color": "#0F0B1E",
+    "light": "#8B5CF666"
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "Novo",
+     "color": "#B6FF3B",
+     "textColor": "#0F0B1E",
+     "y": 360,
+     "size": 44
+    },
+    {
+     "type": "icon",
+     "name": "sparkle",
+     "size": 220,
+     "color": "#B6FF3B",
+     "y": 560,
+     "anim": "spin"
+    },
+    {
+     "type": "title",
+     "text": "Lume",
+     "size": 260,
+     "y": 800,
+     "upper": false,
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "o app que organiza seus gastos sozinho",
+     "size": 46,
+     "y": 990,
+     "color": "#B9B3D6",
+     "weight": 500,
+     "at": 0.8,
+     "maxWidth": 760
+    }
+   ]
+  },
+  {
+   "id": "features",
+   "duration": 7.6,
+   "transitionIn": "zoom-punch",
+   "transitionFrames": 8,
+   "background": {
+    "type": "mesh",
+    "colors": [
+     "#2B1A5E",
+     "#8B5CF6",
+     "#1A1040",
+     "#4C1D95"
+    ],
+    "speed": 0.4
+   },
+   "layers": [
+    {
+     "type": "notification",
+     "app": "Lume",
+     "title": "Gasto fora do padrão",
+     "body": "R$ 89 em delivery hoje",
+     "icon": "warning",
+     "at": 0.0,
+     "y": 390
+    },
+    {
+     "type": "notification",
+     "app": "Lume",
+     "title": "Meta batida",
+     "body": "Você guardou R$ 300 em maio",
+     "icon": "target",
+     "at": 2.4,
+     "y": 640
+    },
+    {
+     "type": "notification",
+     "app": "Lume",
+     "title": "Fatura prevista",
+     "body": "R$ 1.240 vence sexta",
+     "icon": "chart-up",
+     "at": 4.8,
+     "y": 890
+    }
+   ]
+  },
+  {
+   "id": "proof",
+   "duration": 5.0,
+   "transitionIn": "slide-left",
+   "transitionFrames": 8,
+   "background": {
+    "type": "spotlight",
+    "color": "#0F0B1E",
+    "light": "#B6FF3B33"
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "App da semana",
+     "color": "#8B5CF6",
+     "textColor": "#FFFFFF",
+     "y": 340
+    },
+    {
+     "type": "counter",
+     "to": 4.8,
+     "decimals": 1,
+     "suffix": " ★",
+     "countDur": 1.4,
+     "size": 250,
+     "label": "em 12 mil avaliações",
+     "y": 640,
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Quem usa corta 18% dos gastos",
+     "size": 50,
+     "y": 960,
+     "color": "#B9B3D6",
+     "weight": 500,
+     "at": 1.8,
+     "maxWidth": 800
+    }
+   ]
+  },
+  {
+   "id": "offer",
+   "duration": 5.0,
+   "transitionIn": "whip-up",
+   "transitionFrames": 8,
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#0F0B1E",
+     "#3B1D8F"
+    ],
+    "angle": 180
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "Oferta de lançamento",
+     "color": "#B6FF3B",
+     "textColor": "#0F0B1E",
+     "y": 340,
+     "size": 38
+    },
+    {
+     "type": "title",
+     "text": "7 dias de Pro grátis",
+     "highlight": [
+      "grátis"
+     ],
+     "size": 112,
+     "y": 600,
+     "upper": false
+    },
+    {
+     "type": "cta",
+     "text": "Baixe o Lume",
+     "icon": "arrow-down",
+     "sub": "Link na bio",
+     "y": 900,
+     "at": 0.5
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "preset": "boxed-word",
+  "y": 1200,
+  "size": 68,
+  "maxWords": 3,
+  "upper": false,
+  "color": "#FFFFFF",
+  "activeColor": "#B6FF3B",
+  "words": [
+   {
+    "text": "Seu",
+    "start": 0.15,
+    "end": 0.37
+   },
+   {
+    "text": "dinheiro",
+    "start": 0.4,
+    "end": 0.88
+   },
+   {
+    "text": "some",
+    "start": 0.91,
+    "end": 1.19
+   },
+   {
+    "text": "todo",
+    "start": 1.22,
+    "end": 1.49
+   },
+   {
+    "text": "mês",
+    "start": 1.52,
+    "end": 1.74
+   },
+   {
+    "text": "e",
+    "start": 1.77,
+    "end": 1.9
+   },
+   {
+    "text": "você",
+    "start": 1.93,
+    "end": 2.2
+   },
+   {
+    "text": "nem",
+    "start": 2.23,
+    "end": 2.46
+   },
+   {
+    "text": "sabe",
+    "start": 2.49,
+    "end": 2.76
+   },
+   {
+    "text": "pra",
+    "start": 2.79,
+    "end": 3.01
+   },
+   {
+    "text": "onde?",
+    "start": 3.04,
+    "end": 3.37
+   },
+   {
+    "text": "Conheça",
+    "start": 3.8,
+    "end": 4.23
+   },
+   {
+    "text": "o",
+    "start": 4.26,
+    "end": 4.39
+   },
+   {
+    "text": "Lume,",
+    "start": 4.42,
+    "end": 4.75
+   },
+   {
+    "text": "o",
+    "start": 4.78,
+    "end": 4.9
+   },
+   {
+    "text": "app",
+    "start": 4.93,
+    "end": 5.16
+   },
+   {
+    "text": "que",
+    "start": 5.19,
+    "end": 5.42
+   },
+   {
+    "text": "organiza",
+    "start": 5.45,
+    "end": 5.93
+   },
+   {
+    "text": "seus",
+    "start": 5.96,
+    "end": 6.24
+   },
+   {
+    "text": "gastos",
+    "start": 6.27,
+    "end": 6.65
+   },
+   {
+    "text": "sozinho.",
+    "start": 6.68,
+    "end": 7.17
+   },
+   {
+    "text": "Ele",
+    "start": 7.6,
+    "end": 7.89
+   },
+   {
+    "text": "avisa",
+    "start": 7.92,
+    "end": 8.34
+   },
+   {
+    "text": "gasto",
+    "start": 8.37,
+    "end": 8.79
+   },
+   {
+    "text": "fora",
+    "start": 8.82,
+    "end": 9.18
+   },
+   {
+    "text": "do",
+    "start": 9.21,
+    "end": 9.43
+   },
+   {
+    "text": "padrão,",
+    "start": 9.46,
+    "end": 10.01
+   },
+   {
+    "text": "mostra",
+    "start": 10.04,
+    "end": 10.52
+   },
+   {
+    "text": "a",
+    "start": 10.55,
+    "end": 10.72
+   },
+   {
+    "text": "meta",
+    "start": 10.75,
+    "end": 11.1
+   },
+   {
+    "text": "batida",
+    "start": 11.13,
+    "end": 11.62
+   },
+   {
+    "text": "e",
+    "start": 11.65,
+    "end": 11.81
+   },
+   {
+    "text": "prevê",
+    "start": 11.84,
+    "end": 12.26
+   },
+   {
+    "text": "a",
+    "start": 12.29,
+    "end": 12.45
+   },
+   {
+    "text": "fatura",
+    "start": 12.48,
+    "end": 12.96
+   },
+   {
+    "text": "antes",
+    "start": 12.99,
+    "end": 13.41
+   },
+   {
+    "text": "de",
+    "start": 13.44,
+    "end": 13.67
+   },
+   {
+    "text": "ela",
+    "start": 13.7,
+    "end": 13.99
+   },
+   {
+    "text": "chegar.",
+    "start": 14.02,
+    "end": 14.57
+   },
+   {
+    "text": "Nota",
+    "start": 15.0,
+    "end": 15.25
+   },
+   {
+    "text": "quatro",
+    "start": 15.28,
+    "end": 15.63
+   },
+   {
+    "text": "vírgula",
+    "start": 15.66,
+    "end": 16.06
+   },
+   {
+    "text": "oito",
+    "start": 16.09,
+    "end": 16.35
+   },
+   {
+    "text": "em",
+    "start": 16.38,
+    "end": 16.53
+   },
+   {
+    "text": "doze",
+    "start": 16.56,
+    "end": 16.82
+   },
+   {
+    "text": "mil",
+    "start": 16.85,
+    "end": 17.06
+   },
+   {
+    "text": "avaliações.",
+    "start": 17.09,
+    "end": 17.67
+   },
+   {
+    "text": "Quem",
+    "start": 17.7,
+    "end": 17.96
+   },
+   {
+    "text": "usa",
+    "start": 17.99,
+    "end": 18.19
+   },
+   {
+    "text": "corta",
+    "start": 18.22,
+    "end": 18.53
+   },
+   {
+    "text": "dezoito",
+    "start": 18.56,
+    "end": 18.95
+   },
+   {
+    "text": "por",
+    "start": 18.98,
+    "end": 19.19
+   },
+   {
+    "text": "cento.",
+    "start": 19.22,
+    "end": 19.57
+   },
+   {
+    "text": "Baixa",
+    "start": 20.0,
+    "end": 20.41
+   },
+   {
+    "text": "agora",
+    "start": 20.44,
+    "end": 20.85
+   },
+   {
+    "text": "e",
+    "start": 20.88,
+    "end": 21.04
+   },
+   {
+    "text": "ganha",
+    "start": 21.07,
+    "end": 21.48
+   },
+   {
+    "text": "sete",
+    "start": 21.51,
+    "end": 21.86
+   },
+   {
+    "text": "dias",
+    "start": 21.89,
+    "end": 22.24
+   },
+   {
+    "text": "do",
+    "start": 22.27,
+    "end": 22.49
+   },
+   {
+    "text": "Pro",
+    "start": 22.52,
+    "end": 22.81
+   },
+   {
+    "text": "de",
+    "start": 22.84,
+    "end": 23.06
+   },
+   {
+    "text": "graça.",
+    "start": 23.09,
+    "end": 23.56
+   },
+   {
+    "text": "Link",
+    "start": 23.59,
+    "end": 23.94
+   },
+   {
+    "text": "na",
+    "start": 23.97,
+    "end": 24.19
+   },
+   {
+    "text": "bio.",
+    "start": 24.22,
+    "end": 24.57
+   }
+  ]
+ },
+ "effects": [
+  {
+   "type": "flash",
+   "at": 3.6,
+   "dur": 0.12,
+   "color": "#B6FF3B"
+  }
+ ],
+ "overlays": {
+  "progress": {
+   "color": "#B6FF3B",
+   "position": "top"
+  },
+  "grain": 0.04,
+  "vignette": 0.3
+ }
+}
