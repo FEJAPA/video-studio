@@ -1,0 +1,580 @@
+{
+ "meta": {
+  "title": "Storytime POV: a ligação das 03:17",
+  "lang": "pt-BR",
+  "format": "storytime-pov"
+ },
+ "theme": {
+  "bg": "#07060C",
+  "fg": "#F4F1FF",
+  "accent": "#B79CFF",
+  "accent2": "#FF4D6A",
+  "muted": "#8E88A6",
+  "fontDisplay": "Anton",
+  "font": "Inter",
+  "captionFont": "Montserrat"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "duration": 3.1,
+   "transitionIn": "cut",
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#07060C",
+     "#1B1038"
+    ],
+    "angle": 180
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "POV: alguém liga toda noite",
+     "size": 34,
+     "y": 330,
+     "color": "#FF4D6A"
+    },
+    {
+     "type": "glitch-text",
+     "text": "03:17",
+     "size": 300,
+     "y": 600,
+     "anim": "none"
+    },
+    {
+     "type": "card",
+     "title": "Número oculto",
+     "body": "chamando…",
+     "icon": "phone",
+     "w": 860,
+     "y": 930,
+     "at": 0.8,
+     "anim": "slide-up"
+    }
+   ]
+  },
+  {
+   "id": "ignorado",
+   "duration": 3.5,
+   "transitionIn": "blur",
+   "background": {
+    "type": "mesh",
+    "colors": [
+     "#2A1160",
+     "#5B1034",
+     "#101030",
+     "#1B1038"
+    ],
+    "speed": 0.35
+   },
+   "layers": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 6,
+     "size": 330,
+     "y": 620,
+     "countDur": 2.2,
+     "label": "chamadas ignoradas",
+     "color": "#B79CFF"
+    }
+   ]
+  },
+  {
+   "id": "atendi",
+   "duration": 3.4,
+   "transitionIn": "zoom-punch",
+   "background": {
+    "type": "spotlight",
+    "color": "#07060C",
+    "light": "#5B1034AA"
+   },
+   "layers": [
+    {
+     "type": "icon",
+     "name": "phone",
+     "size": 260,
+     "y": 520,
+     "color": "#FF4D6A",
+     "anim": "pop"
+    },
+    {
+     "type": "title",
+     "text": "ATENDI",
+     "size": 230,
+     "y": 820,
+     "anim": "slam",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "id": "voz",
+   "duration": 5.6,
+   "transitionIn": "glitch",
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#07060C",
+     "#1B1038"
+    ],
+    "angle": 180
+   },
+   "layers": [
+    {
+     "type": "quote",
+     "text": "Não pega o elevador amanhã.",
+     "author": "uma voz igual à minha",
+     "size": 76,
+     "y": 760,
+     "at": 1.4,
+     "anim": "blur-in"
+    }
+   ]
+  },
+  {
+   "id": "elevador",
+   "duration": 6.2,
+   "transitionIn": "whip-up",
+   "background": {
+    "type": "mesh",
+    "colors": [
+     "#2A1160",
+     "#5B1034",
+     "#101030",
+     "#1B1038"
+    ],
+    "speed": 0.35
+   },
+   "layers": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 240,
+     "y": 520,
+     "color": "#FF4D6A",
+     "at": 3.1,
+     "anim": "shake"
+    },
+    {
+     "type": "title",
+     "text": "Às nove",
+     "size": 150,
+     "y": 800,
+     "at": 3.3,
+     "anim": "slam"
+    },
+    {
+     "type": "text",
+     "text": "o cabo do elevador rompeu",
+     "size": 52,
+     "weight": 700,
+     "color": "#B79CFF",
+     "y": 950,
+     "at": 4.0,
+     "anim": "slide-up"
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "duration": 7.6,
+   "transitionIn": "flash",
+   "background": {
+    "type": "spotlight",
+    "color": "#07060C",
+    "light": "#2A1160CC"
+   },
+   "layers": [
+    {
+     "type": "glitch-text",
+     "text": "03:17",
+     "size": 200,
+     "y": 450,
+     "at": 0.2,
+     "anim": "none"
+    },
+    {
+     "type": "card",
+     "title": "Eu",
+     "body": "chamada recebida",
+     "icon": "user",
+     "w": 860,
+     "y": 740,
+     "at": 3.3,
+     "anim": "slide-up"
+    },
+    {
+     "type": "title",
+     "text": "Você atenderia?",
+     "highlight": [
+      "atenderia"
+     ],
+     "size": 112,
+     "y": 1010,
+     "at": 5.8,
+     "anim": "slam"
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "preset": "minimal",
+  "y": 1290,
+  "size": 54,
+  "maxWords": 6,
+  "upper": false,
+  "color": "#F4F1FF",
+  "activeColor": "#B79CFF",
+  "hideDuring": [
+   [
+    27.5,
+    29.5
+   ]
+  ],
+  "words": [
+   {
+    "text": "Todo",
+    "start": 0.1,
+    "end": 0.34
+   },
+   {
+    "text": "dia,",
+    "start": 0.38,
+    "end": 0.62
+   },
+   {
+    "text": "às",
+    "start": 0.66,
+    "end": 0.81
+   },
+   {
+    "text": "três",
+    "start": 0.85,
+    "end": 1.09
+   },
+   {
+    "text": "e",
+    "start": 1.13,
+    "end": 1.23
+   },
+   {
+    "text": "dezessete,",
+    "start": 1.27,
+    "end": 1.79
+   },
+   {
+    "text": "meu",
+    "start": 1.83,
+    "end": 2.02
+   },
+   {
+    "text": "celular",
+    "start": 2.06,
+    "end": 2.44
+   },
+   {
+    "text": "tocava.",
+    "start": 2.48,
+    "end": 2.86
+   },
+   {
+    "text": "Número",
+    "start": 3.3,
+    "end": 3.8
+   },
+   {
+    "text": "desconhecido.",
+    "start": 3.84,
+    "end": 4.81
+   },
+   {
+    "text": "Eu",
+    "start": 4.85,
+    "end": 5.08
+   },
+   {
+    "text": "sempre",
+    "start": 5.12,
+    "end": 5.62
+   },
+   {
+    "text": "ignorava.",
+    "start": 5.66,
+    "end": 6.36
+   },
+   {
+    "text": "Até",
+    "start": 6.8,
+    "end": 7.12
+   },
+   {
+    "text": "que",
+    "start": 7.16,
+    "end": 7.47
+   },
+   {
+    "text": "na",
+    "start": 7.51,
+    "end": 7.76
+   },
+   {
+    "text": "quarta-feira,",
+    "start": 7.8,
+    "end": 8.83
+   },
+   {
+    "text": "eu",
+    "start": 8.87,
+    "end": 9.12
+   },
+   {
+    "text": "atendi.",
+    "start": 9.16,
+    "end": 9.76,
+    "emph": true
+   },
+   {
+    "text": "Silêncio.",
+    "start": 10.2,
+    "end": 10.85
+   },
+   {
+    "text": "Depois,",
+    "start": 10.89,
+    "end": 11.42
+   },
+   {
+    "text": "uma",
+    "start": 11.46,
+    "end": 11.73
+   },
+   {
+    "text": "voz",
+    "start": 11.77,
+    "end": 12.05
+   },
+   {
+    "text": "igual",
+    "start": 12.09,
+    "end": 12.49
+   },
+   {
+    "text": "à",
+    "start": 12.53,
+    "end": 12.68
+   },
+   {
+    "text": "minha:",
+    "start": 12.72,
+    "end": 13.18
+   },
+   {
+    "text": "não",
+    "start": 13.22,
+    "end": 13.5
+   },
+   {
+    "text": "pega",
+    "start": 13.54,
+    "end": 13.87
+   },
+   {
+    "text": "o",
+    "start": 13.91,
+    "end": 14.06
+   },
+   {
+    "text": "elevador",
+    "start": 14.1,
+    "end": 14.69
+   },
+   {
+    "text": "amanhã.",
+    "start": 14.73,
+    "end": 15.26
+   },
+   {
+    "text": "Achei",
+    "start": 15.8,
+    "end": 16.19
+   },
+   {
+    "text": "trote.",
+    "start": 16.23,
+    "end": 16.67
+   },
+   {
+    "text": "Fui",
+    "start": 16.71,
+    "end": 16.98
+   },
+   {
+    "text": "de",
+    "start": 17.02,
+    "end": 17.22
+   },
+   {
+    "text": "escada,",
+    "start": 17.26,
+    "end": 17.77
+   },
+   {
+    "text": "por",
+    "start": 17.81,
+    "end": 18.07
+   },
+   {
+    "text": "teimosia.",
+    "start": 18.11,
+    "end": 18.74
+   },
+   {
+    "text": "Às",
+    "start": 18.78,
+    "end": 18.99
+   },
+   {
+    "text": "nove,",
+    "start": 19.03,
+    "end": 19.41
+   },
+   {
+    "text": "o",
+    "start": 19.45,
+    "end": 19.59
+   },
+   {
+    "text": "cabo",
+    "start": 19.63,
+    "end": 19.96
+   },
+   {
+    "text": "do",
+    "start": 20.0,
+    "end": 20.2
+   },
+   {
+    "text": "elevador",
+    "start": 20.24,
+    "end": 20.81
+   },
+   {
+    "text": "rompeu.",
+    "start": 20.85,
+    "end": 21.36
+   },
+   {
+    "text": "Naquela",
+    "start": 22.0,
+    "end": 22.46
+   },
+   {
+    "text": "noite,",
+    "start": 22.5,
+    "end": 22.9
+   },
+   {
+    "text": "três",
+    "start": 22.94,
+    "end": 23.23
+   },
+   {
+    "text": "e",
+    "start": 23.27,
+    "end": 23.39
+   },
+   {
+    "text": "dezessete,",
+    "start": 23.43,
+    "end": 24.06
+   },
+   {
+    "text": "o",
+    "start": 24.1,
+    "end": 24.22
+   },
+   {
+    "text": "celular",
+    "start": 24.26,
+    "end": 24.72
+   },
+   {
+    "text": "tocou.",
+    "start": 24.76,
+    "end": 25.16
+   },
+   {
+    "text": "Na",
+    "start": 25.4,
+    "end": 25.6
+   },
+   {
+    "text": "tela,",
+    "start": 25.64,
+    "end": 26.01
+   },
+   {
+    "text": "meu",
+    "start": 26.05,
+    "end": 26.31
+   },
+   {
+    "text": "próprio",
+    "start": 26.35,
+    "end": 26.84
+   },
+   {
+    "text": "nome.",
+    "start": 26.88,
+    "end": 27.26
+   },
+   {
+    "text": "Você",
+    "start": 27.6,
+    "end": 27.99
+   },
+   {
+    "text": "atenderia?",
+    "start": 28.03,
+    "end": 28.86
+   }
+  ]
+ },
+ "effects": [
+  {
+   "type": "shake",
+   "at": 6.9,
+   "dur": 0.4,
+   "intensity": 0.9
+  },
+  {
+   "type": "flash",
+   "at": 6.8,
+   "dur": 0.12,
+   "color": "#FF4D6A"
+  },
+  {
+   "type": "rgb-split",
+   "at": 10.0,
+   "dur": 0.3
+  },
+  {
+   "type": "shake",
+   "at": 18.9,
+   "dur": 0.4,
+   "intensity": 0.8
+  },
+  {
+   "type": "rgb-split",
+   "at": 25.4,
+   "dur": 0.4
+  }
+ ],
+ "overlays": {
+  "progress": false,
+  "grain": 0.1,
+  "vignette": 0.6
+ }
+}
