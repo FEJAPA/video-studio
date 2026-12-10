@@ -1,0 +1,451 @@
+{
+  "meta": {
+    "title": "Quiz: mamifero que voa",
+    "lang": "pt-BR",
+    "format": "quiz-challenge"
+  },
+  "theme": {
+    "bg": "#120B2E",
+    "accent": "#FFE14D",
+    "accent2": "#8B5CF6",
+    "fontDisplay": "Anton",
+    "font": "Inter",
+    "captionFont": "Montserrat"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "duration": 2.2,
+      "transitionIn": "cut",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#120B2E",
+          "#3B1D8F"
+        ],
+        "angle": 160
+      },
+      "layers": [
+        {
+          "type": "title",
+          "text": "Aposto que você erra",
+          "size": 116,
+          "highlight": [
+            "erra"
+          ],
+          "y": 620
+        },
+        {
+          "type": "emoji",
+          "char": "😏",
+          "size": 170,
+          "y": 920,
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "id": "pergunta",
+      "duration": 3.2,
+      "transitionIn": "zoom-punch",
+      "background": {
+        "type": "spotlight",
+        "color": "#120B2E",
+        "light": "#5B34D6"
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Quiz",
+          "color": "#FFE14D",
+          "textColor": "#111111",
+          "size": 40,
+          "y": 340
+        },
+        {
+          "type": "title",
+          "text": "Qual é o único mamífero que voa de verdade?",
+          "size": 104,
+          "highlight": [
+            "voa"
+          ],
+          "y": 700
+        }
+      ]
+    },
+    {
+      "id": "opcoes",
+      "duration": 6.2,
+      "transitionIn": "whip-left",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#120B2E",
+          "#2A1670"
+        ],
+        "angle": 180
+      },
+      "layers": [
+        {
+          "type": "timer",
+          "seconds": 5,
+          "size": 230,
+          "y": 400,
+          "at": 0.4,
+          "dur": 5.0
+        },
+        {
+          "type": "card",
+          "chip": "A",
+          "title": "Esquilo-voador",
+          "w": 800,
+          "y": 680,
+          "at": 0.2,
+          "dur": 5.2,
+          "anim": "slide-right",
+          "exit": "none"
+        },
+        {
+          "type": "card",
+          "chip": "B",
+          "title": "Morcego",
+          "w": 800,
+          "y": 875,
+          "at": 0.4,
+          "dur": 5.0,
+          "anim": "slide-right",
+          "exit": "none"
+        },
+        {
+          "type": "card",
+          "chip": "C",
+          "title": "Colugo",
+          "w": 800,
+          "y": 1070,
+          "at": 0.6,
+          "dur": 4.8,
+          "anim": "slide-right",
+          "exit": "none"
+        },
+        {
+          "type": "card",
+          "chip": "D",
+          "title": "Gambá",
+          "w": 800,
+          "y": 1265,
+          "at": 0.8,
+          "dur": 4.6,
+          "anim": "slide-right",
+          "exit": "none"
+        },
+        {
+          "type": "badge",
+          "text": "Resposta: B",
+          "color": "#2BD47D",
+          "textColor": "#05210F",
+          "size": 44,
+          "y": 400,
+          "at": 5.4,
+          "anim": "pop"
+        },
+        {
+          "type": "card",
+          "chip": "A",
+          "title": "Esquilo-voador",
+          "state": "wrong",
+          "w": 800,
+          "y": 680,
+          "at": 5.4,
+          "anim": "none"
+        },
+        {
+          "type": "card",
+          "chip": "B",
+          "title": "Morcego",
+          "state": "correct",
+          "w": 800,
+          "y": 875,
+          "at": 5.4,
+          "anim": "none"
+        },
+        {
+          "type": "card",
+          "chip": "C",
+          "title": "Colugo",
+          "state": "dim",
+          "w": 800,
+          "y": 1070,
+          "at": 5.4,
+          "anim": "none"
+        },
+        {
+          "type": "card",
+          "chip": "D",
+          "title": "Gambá",
+          "state": "dim",
+          "w": 800,
+          "y": 1265,
+          "at": 5.4,
+          "anim": "none"
+        }
+      ],
+      "note": "Reveal in place: neutral cards end at 5.4 s and the same cards return with state correct/wrong/dim."
+    },
+    {
+      "id": "revela",
+      "duration": 3.6,
+      "transitionIn": "zoom-punch",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#06210F",
+          "#0B3D1E"
+        ],
+        "angle": 160
+      },
+      "layers": [
+        {
+          "type": "icon",
+          "name": "check",
+          "size": 190,
+          "color": "#2BD47D",
+          "anim": "draw",
+          "y": 480
+        },
+        {
+          "type": "card",
+          "chip": "B",
+          "title": "Morcego",
+          "body": "Esquilo-voador só plana",
+          "state": "correct",
+          "w": 800,
+          "y": 790,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "duration": 3.2,
+      "transitionIn": "whip-up",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#120B2E",
+          "#3B1D8F"
+        ]
+      },
+      "layers": [
+        {
+          "type": "cta",
+          "text": "Acertou?",
+          "icon": "chat",
+          "sub": "Comenta sua resposta",
+          "y": 760
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "preset": "bounce",
+    "y": 1180,
+    "maxWords": 3,
+    "keywords": [
+      "erra",
+      "voa",
+      "morcego"
+    ],
+    "hideDuring": [
+      [
+        0,
+        11.6
+      ],
+      [
+        15.2,
+        18.4
+      ]
+    ],
+    "words": [
+      {
+        "text": "Aposto",
+        "start": 0.1,
+        "end": 0.53
+      },
+      {
+        "text": "que",
+        "start": 0.55,
+        "end": 0.81
+      },
+      {
+        "text": "você",
+        "start": 0.83,
+        "end": 1.15
+      },
+      {
+        "text": "erra",
+        "start": 1.17,
+        "end": 1.49
+      },
+      {
+        "text": "essa.",
+        "start": 1.51,
+        "end": 1.88
+      },
+      {
+        "text": "Qual",
+        "start": 2.4,
+        "end": 2.69
+      },
+      {
+        "text": "é",
+        "start": 2.71,
+        "end": 2.84
+      },
+      {
+        "text": "o",
+        "start": 2.86,
+        "end": 2.99
+      },
+      {
+        "text": "único",
+        "start": 3.01,
+        "end": 3.35
+      },
+      {
+        "text": "mamífero",
+        "start": 3.37,
+        "end": 3.86
+      },
+      {
+        "text": "que",
+        "start": 3.88,
+        "end": 4.11
+      },
+      {
+        "text": "voa",
+        "start": 4.13,
+        "end": 4.37
+      },
+      {
+        "text": "de",
+        "start": 4.39,
+        "end": 4.57
+      },
+      {
+        "text": "verdade?",
+        "start": 4.59,
+        "end": 5.08
+      },
+      {
+        "text": "A,",
+        "start": 5.7,
+        "end": 6.06
+      },
+      {
+        "text": "B,",
+        "start": 6.08,
+        "end": 6.44
+      },
+      {
+        "text": "C",
+        "start": 6.46,
+        "end": 6.72
+      },
+      {
+        "text": "ou",
+        "start": 6.74,
+        "end": 7.1
+      },
+      {
+        "text": "D?",
+        "start": 7.12,
+        "end": 7.48
+      },
+      {
+        "text": "É",
+        "start": 10.9,
+        "end": 11.05
+      },
+      {
+        "text": "o",
+        "start": 11.07,
+        "end": 11.2
+      },
+      {
+        "text": "morcego!",
+        "start": 11.22,
+        "end": 11.6
+      },
+      {
+        "text": "Esquilo-voador",
+        "start": 11.9,
+        "end": 12.9
+      },
+      {
+        "text": "só",
+        "start": 12.92,
+        "end": 13.15
+      },
+      {
+        "text": "plana.",
+        "start": 13.17,
+        "end": 13.7
+      },
+      {
+        "text": "Acertou?",
+        "start": 15.5,
+        "end": 16.14
+      },
+      {
+        "text": "Comenta",
+        "start": 16.16,
+        "end": 16.73
+      },
+      {
+        "text": "sua",
+        "start": 16.75,
+        "end": 17.06
+      },
+      {
+        "text": "resposta.",
+        "start": 17.08,
+        "end": 17.78
+      }
+    ]
+  },
+  "effects": [
+    {
+      "type": "rgb-split",
+      "at": 0.2,
+      "dur": 0.3
+    },
+    {
+      "type": "flash",
+      "at": 10.8,
+      "dur": 0.25,
+      "color": "#FFFFFF"
+    },
+    {
+      "type": "shake",
+      "at": 10.85,
+      "dur": 0.35,
+      "intensity": 14
+    },
+    {
+      "type": "zoom",
+      "at": 10.9,
+      "dur": 0.6,
+      "scale": 1.06,
+      "x": 540,
+      "y": 875
+    }
+  ],
+  "overlays": {
+    "progress": {
+      "color": "#FFE14D",
+      "position": "top"
+    },
+    "grain": 0.04,
+    "vignette": 0.3
+  }
+}
