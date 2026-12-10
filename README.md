@@ -6,8 +6,9 @@ por palavra, os gráficos animados, a trilha e os efeitos sonoros, renderiza o v
 Também edita vídeos que você gravou: corta os silêncios, passa para 9:16 e coloca legendas e elementos na tela.
 Funciona em português e inglês.
 
-> **Licença: todos os direitos reservados.** Você pode ler este código. Usar, instalar, copiar ou modificar
-> exige permissão por escrito do dono. Veja a [LICENSE](LICENSE). Para pedir permissão, abra uma issue.
+> **Licença: uso livre, sem modificação.** Você pode instalar e usar a skill, inclusive para trabalho, e os
+> vídeos que fizer são seus. Modificar, copiar para outro projeto, redistribuir ou apresentar como seu exige
+> permissão por escrito do dono. Veja a [LICENSE](LICENSE). Sugestões e pedidos de permissão: abra uma issue.
 
 ## O que ela faz
 
@@ -28,6 +29,15 @@ fontes públicas listadas em `references/setup.md`.
 talking-head-captions, tutorial-screen, storytime-pov, top-list, fact-bomb, myth-vs-fact, quiz-challenge,
 ai-tool-demo, data-story, product-showcase e quote-motivational. Cada um tem guia, timeline de exemplo e
 prévia (`formats/README.md`).
+
+## Instalação
+
+```bash
+git clone https://github.com/FEJAPA/video-studio ~/.claude/skills/video-studio
+```
+
+Depois siga `references/setup.md` para criar o ambiente local (uma vez só). Numa sessão nova do Claude Code,
+peça algo como "faz um reel sobre X" ou digite `/video-studio`.
 
 ## Requisitos
 
