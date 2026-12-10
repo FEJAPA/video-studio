@@ -38,7 +38,7 @@ the other scripts run with any Python that has numpy. Run scripts from `SKILL/sc
 3. **Format** - Shortlist 2 entries in `formats/index.json` by `keywords`/`best_for`, rule out `avoid_for`,
    pick one (or combine: structure from one, look from another) and say why in one line. Read its GUIDE fully
    and look at `preview.png`.
-4. **Creative round** - For a video made from scratch, spawn 3 subagents in parallel (model `sonnet`), each
+4. **Creative round** - For a video made from scratch, spawn 3 subagents in parallel (default model, unless the user asks for another), each
    given the brief, the chosen GUIDE path and the references, each asked for ONE distinct concept: 3 hook
    options, the full beat-by-beat script sized to the duration, and the visual idea per beat. Pick the best
    hook and script (or merge), judged against the viral checklist in `references/hooks-retention.md`.
