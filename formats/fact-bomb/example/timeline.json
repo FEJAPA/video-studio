@@ -1,0 +1,554 @@
+{
+  "meta": {
+    "title": "4 fatos que parecem mentira",
+    "lang": "pt-BR",
+    "format": "fact-bomb"
+  },
+  "theme": {
+    "bg": "#05070D",
+    "accent": "#00E5FF",
+    "accent2": "#FF2D55",
+    "fontDisplay": "Anton",
+    "font": "Space Grotesk",
+    "captionFont": "Montserrat"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "duration": 2.6,
+      "transitionIn": "cut",
+      "background": {
+        "type": "grid",
+        "color": "#05070D",
+        "lineColor": "#0E2A3A",
+        "size": 90,
+        "glow": "#00E5FF"
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "4 fatos",
+          "color": "#00E5FF",
+          "textColor": "#05070D",
+          "size": 40,
+          "y": 340
+        },
+        {
+          "type": "glitch-text",
+          "text": "Você sabia?",
+          "size": 150,
+          "y": 620
+        },
+        {
+          "type": "emoji",
+          "char": "🤯",
+          "size": 170,
+          "y": 900,
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "id": "fato-1",
+      "duration": 4.2,
+      "transitionIn": "glitch",
+      "background": {
+        "type": "grid",
+        "color": "#05070D",
+        "lineColor": "#0E2A3A",
+        "size": 90,
+        "glow": "#00E5FF"
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Fato 1",
+          "color": "#00E5FF",
+          "textColor": "#05070D",
+          "size": 40,
+          "y": 340
+        },
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 3000,
+          "suffix": " anos",
+          "countDur": 1.3,
+          "size": 170,
+          "label": "e o mel ainda dava pra comer",
+          "y": 600
+        },
+        {
+          "type": "emoji",
+          "char": "🍯",
+          "size": 150,
+          "y": 900,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "id": "fato-2",
+      "duration": 4.0,
+      "transitionIn": "zoom-punch",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#05070D",
+          "#2A0A18"
+        ],
+        "angle": 160
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Fato 2",
+          "color": "#00E5FF",
+          "textColor": "#05070D",
+          "size": 40,
+          "y": 340
+        },
+        {
+          "type": "counter",
+          "prefix": "~",
+          "from": 0,
+          "to": 100,
+          "countDur": 0.9,
+          "size": 280,
+          "label": "raios por segundo na Terra",
+          "color": "#FFE14D",
+          "y": 600
+        },
+        {
+          "type": "emoji",
+          "char": "⚡",
+          "size": 150,
+          "y": 920,
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "fato-3",
+      "duration": 4.2,
+      "transitionIn": "whip-up",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#05070D",
+          "#06223A"
+        ],
+        "angle": 180
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Fato 3",
+          "color": "#00E5FF",
+          "textColor": "#05070D",
+          "size": 40,
+          "y": 340
+        },
+        {
+          "type": "ring",
+          "value": 80,
+          "label": "do oceano inexplorado",
+          "size": 520,
+          "y": 680
+        }
+      ]
+    },
+    {
+      "id": "fato-4",
+      "duration": 4.0,
+      "transitionIn": "flash",
+      "background": {
+        "type": "grid",
+        "color": "#05070D",
+        "lineColor": "#0E2A3A",
+        "size": 90,
+        "glow": "#00E5FF"
+      },
+      "layers": [
+        {
+          "type": "badge",
+          "text": "Fato 4",
+          "color": "#00E5FF",
+          "textColor": "#05070D",
+          "size": 40,
+          "y": 340
+        },
+        {
+          "type": "title",
+          "text": "Dia > Ano",
+          "size": 160,
+          "highlight": [
+            "Ano"
+          ],
+          "y": 480
+        },
+        {
+          "type": "bars",
+          "items": [
+            {
+              "label": "Dia em Vênus",
+              "value": 243,
+              "color": "#FF2D55"
+            },
+            {
+              "label": "Ano em Vênus",
+              "value": 225,
+              "color": "#00E5FF"
+            }
+          ],
+          "max": 250,
+          "unit": " dias",
+          "width": 860,
+          "y": 830,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "duration": 2.8,
+      "transitionIn": "glitch",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#05070D",
+          "#0B2A3A"
+        ]
+      },
+      "layers": [
+        {
+          "type": "cta",
+          "text": "Qual te chocou?",
+          "icon": "chat",
+          "sub": "Comenta o número do fato",
+          "y": 760
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "preset": "keyword-pop",
+    "y": 1180,
+    "maxWords": 3,
+    "keywords": [
+      "mel",
+      "raios",
+      "oceano",
+      "vênus",
+      "dia",
+      "ano",
+      "mil"
+    ],
+    "hideDuring": [
+      [
+        19.0,
+        21.8
+      ]
+    ],
+    "words": [
+      {
+        "text": "Você",
+        "start": 0.1,
+        "end": 0.33
+      },
+      {
+        "text": "sabia?",
+        "start": 0.35,
+        "end": 0.66
+      },
+      {
+        "text": "Quatro",
+        "start": 0.68,
+        "end": 0.99
+      },
+      {
+        "text": "fatos",
+        "start": 1.01,
+        "end": 1.28
+      },
+      {
+        "text": "que",
+        "start": 1.3,
+        "end": 1.49
+      },
+      {
+        "text": "parecem",
+        "start": 1.51,
+        "end": 1.86
+      },
+      {
+        "text": "mentira.",
+        "start": 1.88,
+        "end": 2.28
+      },
+      {
+        "text": "O",
+        "start": 2.9,
+        "end": 3.03
+      },
+      {
+        "text": "mel",
+        "start": 3.05,
+        "end": 3.28
+      },
+      {
+        "text": "nunca",
+        "start": 3.3,
+        "end": 3.63
+      },
+      {
+        "text": "estraga.",
+        "start": 3.65,
+        "end": 4.13
+      },
+      {
+        "text": "Acharam",
+        "start": 4.15,
+        "end": 4.58
+      },
+      {
+        "text": "mel",
+        "start": 4.6,
+        "end": 4.83
+      },
+      {
+        "text": "de",
+        "start": 4.85,
+        "end": 5.03
+      },
+      {
+        "text": "três",
+        "start": 5.05,
+        "end": 5.33
+      },
+      {
+        "text": "mil",
+        "start": 5.35,
+        "end": 5.58
+      },
+      {
+        "text": "anos,",
+        "start": 5.6,
+        "end": 5.93
+      },
+      {
+        "text": "ainda",
+        "start": 5.95,
+        "end": 6.28
+      },
+      {
+        "text": "bom.",
+        "start": 6.3,
+        "end": 6.58
+      },
+      {
+        "text": "Caem",
+        "start": 7.0,
+        "end": 7.37
+      },
+      {
+        "text": "cerca",
+        "start": 7.39,
+        "end": 7.83
+      },
+      {
+        "text": "de",
+        "start": 7.85,
+        "end": 8.09
+      },
+      {
+        "text": "cem",
+        "start": 8.11,
+        "end": 8.42
+      },
+      {
+        "text": "raios",
+        "start": 8.44,
+        "end": 8.88
+      },
+      {
+        "text": "por",
+        "start": 8.9,
+        "end": 9.21
+      },
+      {
+        "text": "segundo",
+        "start": 9.23,
+        "end": 9.79
+      },
+      {
+        "text": "na",
+        "start": 9.81,
+        "end": 10.06
+      },
+      {
+        "text": "Terra.",
+        "start": 10.08,
+        "end": 10.58
+      },
+      {
+        "text": "Mais",
+        "start": 11.0,
+        "end": 11.32
+      },
+      {
+        "text": "de",
+        "start": 11.34,
+        "end": 11.55
+      },
+      {
+        "text": "oitenta",
+        "start": 11.57,
+        "end": 12.06
+      },
+      {
+        "text": "por",
+        "start": 12.08,
+        "end": 12.34
+      },
+      {
+        "text": "cento",
+        "start": 12.36,
+        "end": 12.74
+      },
+      {
+        "text": "do",
+        "start": 12.76,
+        "end": 12.97
+      },
+      {
+        "text": "oceano",
+        "start": 12.99,
+        "end": 13.42
+      },
+      {
+        "text": "nunca",
+        "start": 13.44,
+        "end": 13.82
+      },
+      {
+        "text": "foi",
+        "start": 13.84,
+        "end": 14.1
+      },
+      {
+        "text": "explorado.",
+        "start": 14.12,
+        "end": 14.78
+      },
+      {
+        "text": "Em",
+        "start": 15.2,
+        "end": 15.46
+      },
+      {
+        "text": "Vênus,",
+        "start": 15.48,
+        "end": 16.03
+      },
+      {
+        "text": "um",
+        "start": 16.05,
+        "end": 16.31
+      },
+      {
+        "text": "dia",
+        "start": 16.33,
+        "end": 16.67
+      },
+      {
+        "text": "dura",
+        "start": 16.69,
+        "end": 17.09
+      },
+      {
+        "text": "mais",
+        "start": 17.11,
+        "end": 17.52
+      },
+      {
+        "text": "que",
+        "start": 17.54,
+        "end": 17.87
+      },
+      {
+        "text": "um",
+        "start": 17.89,
+        "end": 18.16
+      },
+      {
+        "text": "ano.",
+        "start": 18.18,
+        "end": 18.58
+      },
+      {
+        "text": "Qual",
+        "start": 19.3,
+        "end": 19.69
+      },
+      {
+        "text": "fato",
+        "start": 19.71,
+        "end": 20.09
+      },
+      {
+        "text": "te",
+        "start": 20.11,
+        "end": 20.36
+      },
+      {
+        "text": "chocou",
+        "start": 20.38,
+        "end": 20.91
+      },
+      {
+        "text": "mais?",
+        "start": 20.93,
+        "end": 21.38
+      }
+    ]
+  },
+  "effects": [
+    {
+      "type": "rgb-split",
+      "at": 0.2,
+      "dur": 0.4
+    },
+    {
+      "type": "shake",
+      "at": 4.4,
+      "dur": 0.3,
+      "intensity": 10
+    },
+    {
+      "type": "shake",
+      "at": 7.8,
+      "dur": 0.4,
+      "intensity": 14
+    },
+    {
+      "type": "flash",
+      "at": 15.0,
+      "dur": 0.2,
+      "color": "#00E5FF"
+    },
+    {
+      "type": "rgb-split",
+      "at": 15.6,
+      "dur": 0.4
+    }
+  ],
+  "overlays": {
+    "progress": {
+      "color": "#00E5FF",
+      "position": "top"
+    },
+    "grain": 0.06,
+    "vignette": 0.4
+  }
+}
