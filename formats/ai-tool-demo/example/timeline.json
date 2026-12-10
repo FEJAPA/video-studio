@@ -1,0 +1,644 @@
+{
+ "meta": {
+  "title": "Reunião de 1h em 9 segundos",
+  "lang": "pt-BR",
+  "format": "ai-tool-demo",
+  "handle": "@nimbo.prompts"
+ },
+ "theme": {
+  "bg": "#07090F",
+  "fg": "#FFFFFF",
+  "accent": "#39FFB6",
+  "accent2": "#7C5CFF",
+  "muted": "#8B93A7",
+  "font": "Space Grotesk",
+  "fontDisplay": "Space Grotesk",
+  "captionFont": "JetBrains Mono",
+  "grade": "none"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "duration": 3.4,
+   "background": {
+    "type": "grid",
+    "color": "#07090F",
+    "lineColor": "rgba(57,255,182,0.08)",
+    "size": 90,
+    "glow": "#39FFB633"
+   },
+   "note": "Result first: finished output on screen at frame 0",
+   "layers": [
+    {
+     "type": "title",
+     "text": "Reunião de 1h em 9 segundos",
+     "highlight": [
+      "9",
+      "segundos"
+     ],
+     "size": 112,
+     "y": 440,
+     "maxWidth": 880,
+     "upper": false
+    },
+    {
+     "type": "card",
+     "emoji": "✅",
+     "title": "Plano de ação pronto",
+     "body": "3 tarefas · 3 donos · 3 prazos",
+     "w": 900,
+     "y": 880,
+     "at": 0.5,
+     "anim": "slide-up"
+    }
+   ]
+  },
+  {
+   "id": "prompt",
+   "duration": 4.2,
+   "transitionIn": "zoom-punch",
+   "transitionFrames": 8,
+   "background": {
+    "type": "spotlight",
+    "color": "#07090F",
+    "light": "#7C5CFF44"
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "O prompt",
+     "y": 330,
+     "color": "#39FFB6",
+     "textColor": "#07090F"
+    },
+    {
+     "type": "prompt",
+     "label": "Prompt",
+     "text": "Transforme estas notas em tarefas, com dono e prazo.",
+     "response": "Pronto. Cole as notas aqui.",
+     "cps": 28,
+     "y": 760,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "duration": 5.0,
+   "transitionIn": "whip-left",
+   "transitionFrames": 8,
+   "background": {
+    "type": "grid",
+    "color": "#07090F",
+    "lineColor": "rgba(124,92,255,0.10)",
+    "size": 90,
+    "glow": "#7C5CFF33"
+   },
+   "layers": [
+    {
+     "type": "chat",
+     "stagger": 1.5,
+     "width": 900,
+     "y": 740,
+     "messages": [
+      {
+       "from": "me",
+       "text": "Notas: lançamento adiado. Ana revisa o texto, Beto vê o preço."
+      },
+      {
+       "from": "ai",
+       "text": "Entendi. Gerando as tarefas..."
+      },
+      {
+       "from": "ai",
+       "text": "Pronto: 3 tarefas, 3 donos, 3 prazos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "duration": 4.4,
+   "transitionIn": "flash",
+   "transitionFrames": 6,
+   "background": {
+    "type": "spotlight",
+    "color": "#07090F",
+    "light": "#39FFB633"
+   },
+   "layers": [
+    {
+     "type": "badge",
+     "text": "Resultado",
+     "y": 330,
+     "color": "#39FFB6",
+     "textColor": "#07090F"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ana · revisar o texto · sex",
+      "Beto · fechar o preço · qui",
+      "Cris · avisar o cliente · seg"
+     ],
+     "style": "check",
+     "size": 54,
+     "width": 880,
+     "stagger": 0.7,
+     "y": 740,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "duration": 5.0,
+   "transitionIn": "slide-left",
+   "transitionFrames": 8,
+   "background": {
+    "type": "grid",
+    "color": "#07090F",
+    "lineColor": "rgba(57,255,182,0.08)",
+    "size": 90,
+    "glow": "#39FFB62A"
+   },
+   "layers": [
+    {
+     "type": "title",
+     "text": "Faça em 3 passos",
+     "highlight": [
+      "3",
+      "passos"
+     ],
+     "size": 104,
+     "y": 360,
+     "upper": false
+    },
+    {
+     "type": "list",
+     "items": [
+      "Cole as notas",
+      "Peça dono e prazo",
+      "Copie pro seu app"
+     ],
+     "style": "number",
+     "size": 68,
+     "width": 860,
+     "stagger": 1.1,
+     "y": 800,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "duration": 3.2,
+   "transitionIn": "zoom-punch",
+   "transitionFrames": 8,
+   "background": {
+    "type": "gradient",
+    "colors": [
+     "#07090F",
+     "#1B1048"
+    ],
+    "angle": 180
+   },
+   "layers": [
+    {
+     "type": "title",
+     "text": "9 segundos",
+     "size": 150,
+     "y": 470,
+     "color": "#39FFB6",
+     "upper": false
+    },
+    {
+     "type": "cta",
+     "text": "Salva pra testar",
+     "icon": "bolt",
+     "sub": "Segue pra mais prompts",
+     "y": 800,
+     "at": 0.3
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "preset": "neon",
+  "y": 1190,
+  "size": 64,
+  "maxWords": 3,
+  "upper": false,
+  "color": "#FFFFFF",
+  "activeColor": "#39FFB6",
+  "words": [
+   {
+    "text": "Uma",
+    "start": 0.15,
+    "end": 0.32
+   },
+   {
+    "text": "reunião",
+    "start": 0.35,
+    "end": 0.69
+   },
+   {
+    "text": "de",
+    "start": 0.72,
+    "end": 0.85
+   },
+   {
+    "text": "uma",
+    "start": 0.88,
+    "end": 1.05
+   },
+   {
+    "text": "hora",
+    "start": 1.08,
+    "end": 1.29
+   },
+   {
+    "text": "virou",
+    "start": 1.32,
+    "end": 1.57
+   },
+   {
+    "text": "um",
+    "start": 1.6,
+    "end": 1.74
+   },
+   {
+    "text": "plano",
+    "start": 1.77,
+    "end": 2.02
+   },
+   {
+    "text": "de",
+    "start": 2.05,
+    "end": 2.18
+   },
+   {
+    "text": "ação",
+    "start": 2.21,
+    "end": 2.42
+   },
+   {
+    "text": "em",
+    "start": 2.45,
+    "end": 2.58
+   },
+   {
+    "text": "nove",
+    "start": 2.61,
+    "end": 2.83
+   },
+   {
+    "text": "segundos.",
+    "start": 2.86,
+    "end": 3.27
+   },
+   {
+    "text": "O",
+    "start": 3.55,
+    "end": 3.65
+   },
+   {
+    "text": "truque",
+    "start": 3.68,
+    "end": 3.99
+   },
+   {
+    "text": "é",
+    "start": 4.02,
+    "end": 4.12
+   },
+   {
+    "text": "um",
+    "start": 4.15,
+    "end": 4.3
+   },
+   {
+    "text": "prompt",
+    "start": 4.33,
+    "end": 4.64
+   },
+   {
+    "text": "só.",
+    "start": 4.67,
+    "end": 4.86
+   },
+   {
+    "text": "Cola",
+    "start": 4.89,
+    "end": 5.11
+   },
+   {
+    "text": "as",
+    "start": 5.14,
+    "end": 5.29
+   },
+   {
+    "text": "notas",
+    "start": 5.32,
+    "end": 5.59
+   },
+   {
+    "text": "e",
+    "start": 5.62,
+    "end": 5.72
+   },
+   {
+    "text": "pede",
+    "start": 5.75,
+    "end": 5.98
+   },
+   {
+    "text": "tarefa",
+    "start": 6.01,
+    "end": 6.32
+   },
+   {
+    "text": "com",
+    "start": 6.35,
+    "end": 6.54
+   },
+   {
+    "text": "dono",
+    "start": 6.57,
+    "end": 6.8
+   },
+   {
+    "text": "e",
+    "start": 6.83,
+    "end": 6.93
+   },
+   {
+    "text": "prazo.",
+    "start": 6.96,
+    "end": 7.27
+   },
+   {
+    "text": "A",
+    "start": 7.8,
+    "end": 7.97
+   },
+   {
+    "text": "IA",
+    "start": 8.0,
+    "end": 8.24
+   },
+   {
+    "text": "lê",
+    "start": 8.27,
+    "end": 8.51
+   },
+   {
+    "text": "tudo,",
+    "start": 8.54,
+    "end": 8.98
+   },
+   {
+    "text": "separa",
+    "start": 9.01,
+    "end": 9.52
+   },
+   {
+    "text": "quem",
+    "start": 9.55,
+    "end": 9.92
+   },
+   {
+    "text": "faz",
+    "start": 9.95,
+    "end": 10.26
+   },
+   {
+    "text": "o",
+    "start": 10.29,
+    "end": 10.46
+   },
+   {
+    "text": "quê",
+    "start": 10.49,
+    "end": 10.79
+   },
+   {
+    "text": "e",
+    "start": 10.82,
+    "end": 10.99
+   },
+   {
+    "text": "já",
+    "start": 11.02,
+    "end": 11.26
+   },
+   {
+    "text": "põe",
+    "start": 11.29,
+    "end": 11.6
+   },
+   {
+    "text": "a",
+    "start": 11.63,
+    "end": 11.8
+   },
+   {
+    "text": "data.",
+    "start": 11.83,
+    "end": 12.27
+   },
+   {
+    "text": "Saiu",
+    "start": 12.8,
+    "end": 13.07
+   },
+   {
+    "text": "pronto:",
+    "start": 13.1,
+    "end": 13.53
+   },
+   {
+    "text": "Ana",
+    "start": 13.56,
+    "end": 13.78
+   },
+   {
+    "text": "revisa,",
+    "start": 13.81,
+    "end": 14.24
+   },
+   {
+    "text": "Beto",
+    "start": 14.27,
+    "end": 14.54
+   },
+   {
+    "text": "fecha",
+    "start": 14.57,
+    "end": 14.9
+   },
+   {
+    "text": "o",
+    "start": 14.93,
+    "end": 15.05
+   },
+   {
+    "text": "preço,",
+    "start": 15.08,
+    "end": 15.45
+   },
+   {
+    "text": "Cris",
+    "start": 15.48,
+    "end": 15.76
+   },
+   {
+    "text": "avisa",
+    "start": 15.79,
+    "end": 16.11
+   },
+   {
+    "text": "o",
+    "start": 16.14,
+    "end": 16.26
+   },
+   {
+    "text": "cliente.",
+    "start": 16.29,
+    "end": 16.77
+   },
+   {
+    "text": "Um:",
+    "start": 17.2,
+    "end": 17.47
+   },
+   {
+    "text": "cola",
+    "start": 17.5,
+    "end": 17.83
+   },
+   {
+    "text": "as",
+    "start": 17.86,
+    "end": 18.07
+   },
+   {
+    "text": "notas.",
+    "start": 18.1,
+    "end": 18.56
+   },
+   {
+    "text": "Dois:",
+    "start": 18.59,
+    "end": 18.98
+   },
+   {
+    "text": "pede",
+    "start": 19.01,
+    "end": 19.34
+   },
+   {
+    "text": "dono",
+    "start": 19.37,
+    "end": 19.7
+   },
+   {
+    "text": "e",
+    "start": 19.73,
+    "end": 19.88
+   },
+   {
+    "text": "prazo.",
+    "start": 19.91,
+    "end": 20.36
+   },
+   {
+    "text": "Três:",
+    "start": 20.39,
+    "end": 20.79
+   },
+   {
+    "text": "copia",
+    "start": 20.82,
+    "end": 21.21
+   },
+   {
+    "text": "pro",
+    "start": 21.24,
+    "end": 21.51
+   },
+   {
+    "text": "app.",
+    "start": 21.54,
+    "end": 21.87
+   },
+   {
+    "text": "Salva",
+    "start": 22.2,
+    "end": 22.52
+   },
+   {
+    "text": "esse",
+    "start": 22.55,
+    "end": 22.82
+   },
+   {
+    "text": "vídeo",
+    "start": 22.85,
+    "end": 23.17
+   },
+   {
+    "text": "e",
+    "start": 23.2,
+    "end": 23.32
+   },
+   {
+    "text": "testa",
+    "start": 23.35,
+    "end": 23.67
+   },
+   {
+    "text": "na",
+    "start": 23.7,
+    "end": 23.87
+   },
+   {
+    "text": "sua",
+    "start": 23.9,
+    "end": 24.12
+   },
+   {
+    "text": "próxima",
+    "start": 24.15,
+    "end": 24.57
+   },
+   {
+    "text": "reunião.",
+    "start": 24.6,
+    "end": 25.07
+   }
+  ]
+ },
+ "effects": [
+  {
+   "type": "rgb-split",
+   "at": 0.0,
+   "dur": 0.3
+  },
+  {
+   "type": "flash",
+   "at": 12.6,
+   "dur": 0.15,
+   "color": "#39FFB6"
+  }
+ ],
+ "overlays": {
+  "progress": {
+   "color": "#39FFB6",
+   "position": "top"
+  },
+  "grain": 0.05,
+  "vignette": 0.35
+ }
+}
