@@ -1,33 +1,43 @@
-Video Studio - Licença de Todos os Direitos Reservados
+Video Studio - Licença de Uso Sem Modificação
 
-Copyright (c) 2026 FEJAPA. Todos os direitos reservados.
+Copyright (c) 2026 FEJAPA. Todos os direitos reservados, exceto o que esta
+licença permite expressamente.
 
-Este repositório (o "Software") é público para que possa ser lido. Ele não é
-código aberto. Torná-lo público não concede nenhuma licença além da descrita abaixo.
+Este repositório (o "Software") é público para que possa ser lido e usado do
+jeito que está. Ele não é código aberto.
 
-1. Permitido sem pedir: ver o código-fonte no site onde ele está hospedado e
-   fazer o fork que os termos de serviço da própria plataforma permitem dentro
-   dela.
+1. Permitido sem pedir:
+   a. ver o código-fonte e fazer o fork que os termos de serviço da plataforma
+      onde ele está hospedado permitem dentro dela;
+   b. baixar, instalar e usar o Software sem alterações, inclusive como skill de
+      um assistente de IA, para fins pessoais ou profissionais;
+   c. fazer as cópias locais que a instalação e o uso exigem (por exemplo a
+      cópia do motor que o próprio Software faz na pasta de execução);
+   d. usar como quiser, inclusive comercialmente, os vídeos e demais arquivos
+      que você produzir com o Software.
 
 2. Proibido sem permissão prévia e por escrito do titular dos direitos:
-   a. usar, executar ou instalar o Software, no todo ou em parte, inclusive como
-      skill, plugin ou agente de qualquer assistente de IA;
-   b. copiar, modificar, traduzir ou criar obras derivadas, inclusive reaproveitar
-      em outro lugar os formatos, guias, prompts, scripts ou o código do motor;
-   c. distribuir, publicar, sublicenciar, vender ou hospedar o Software ou
-      qualquer obra derivada;
-   d. usar o Software, ou vídeos produzidos com ele, para qualquer fim comercial;
-   e. usar o Software ou seu conteúdo para treinar ou avaliar modelos de
+   a. modificar, traduzir ou criar obras derivadas do Software, inclusive
+      reaproveitar em outro projeto os formatos, guias, prompts, scripts ou o
+      código do motor;
+   b. copiar, redistribuir, republicar, sublicenciar, vender ou hospedar o
+      Software, no todo ou em parte, com ou sem alterações, fora do fork
+      permitido no item 1a;
+   c. apresentar o Software, ou algo derivado dele, como obra sua ou de
+      terceiros, ou remover este aviso de direitos autorais;
+   d. usar o Software ou seu conteúdo para treinar ou avaliar modelos de
       aprendizado de máquina.
 
-3. A permissão é pedida abrindo uma issue neste repositório. Ela só vale se for
-   concedida por escrito pelo titular dos direitos, no escopo descrito nela, e
-   pode ser limitada ou revogada para usos futuros.
+3. Sugestões e correções são bem-vindas como issues neste repositório. Pedidos
+   de permissão para o item 2 também são feitos por issue. A permissão só vale
+   se for concedida por escrito pelo titular dos direitos, no escopo descrito
+   nela, e pode ser limitada ou revogada para usos futuros.
 
 4. Componentes de terceiros que o Software baixa ou dos quais depende (por
    exemplo Remotion, PyTorch, faster-whisper, Kokoro, vozes do Piper e Google
-   Fonts) não fazem parte desta licença. Eles seguem as próprias licenças, e quem
-   receber permissão para usar o Software também precisa cumpri-las.
+   Fonts) não fazem parte desta licença. Eles seguem as próprias licenças, que
+   quem usa o Software também precisa cumprir. O Remotion, por exemplo, exige
+   licença paga para algumas empresas.
 
 5. O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIA DE
    QUALQUER TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, SEM LIMITAÇÃO, GARANTIAS DE
