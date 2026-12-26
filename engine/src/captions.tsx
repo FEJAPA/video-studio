@@ -24,6 +24,16 @@ export const chunkWords = (words: Word[], maxWords: number): Chunk[] => {
   return chunks.map((c, i) => ({...c, end: Math.min(chunks[i + 1]?.start ?? c.end + 0.6, c.end + 0.6)}));
 };
 
+// Size at which the longest word still fits the caption area (900 px with the room it needs to grow).
+let ruler: CanvasRenderingContext2D | null = null;
+const fitSize = (texts: string[], family: string, weight: number, size: number) => {
+  ruler ??= document.createElement('canvas').getContext('2d');
+  if (!ruler) return size;
+  ruler.font = `${weight} ${size}px ${family}`;
+  const widest = Math.max(...texts.map((x) => ruler!.measureText(x).width + x.length * 0.5));
+  return widest * 1.06 + size * 0.4 > 900 ? Math.floor((size * 900) / (widest * 1.06 + size * 0.4)) : size;
+};
+
 export const CaptionsView: React.FC<{c: Captions; words: Word[]}> = ({c, words}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -40,9 +50,12 @@ export const CaptionsView: React.FC<{c: Captions; words: Word[]}> = ({c, words})
   const cf = Math.round((t - ch.start) * fps);
   const keys = new Set((c.keywords ?? []).map(norm));
   const upper = c.upper ?? preset !== 'minimal';
-  const size = c.size ?? (preset === 'minimal' ? 58 : 84);
+  const fontFam = font(theme.captionFont, 'Montserrat');
+  const size = fitSize(ch.words.map((w) => (upper ? w.text.toUpperCase() : w.text)), fontFam, preset === 'minimal' ? 700 : 900, c.size ?? (preset === 'minimal' ? 58 : 84));
   const accent = c.activeColor ?? theme.accent;
   const base = c.color ?? '#FFFFFF';
+  const dark = /^#[0-9a-f]{6}$/i.test(base) && [1, 3, 5].reduce((sum, i) => sum + parseInt(base.slice(i, i + 2), 16), 0) < 330;
+  const boxColor = c.box ?? (dark ? 'none' : 'rgba(0,0,0,0.62)');
   const enter = sp(cf, fps, {damping: 13, stiffness: 260});
 
   const wordEl = (w: Word, i: number) => {
@@ -86,10 +99,9 @@ export const CaptionsView: React.FC<{c: Captions; words: Word[]}> = ({c, words})
     }
   };
 
-  const fontFam = font(theme.captionFont, 'Montserrat');
   const box: React.CSSProperties =
     preset === 'minimal'
-      ? {background: 'rgba(0,0,0,0.62)', borderRadius: 22, padding: '14px 26px', fontWeight: 700, opacity: interpolate(cf, [0, 4], [0, 1], clamp)}
+      ? {background: boxColor === 'none' ? undefined : boxColor, borderRadius: 22, padding: '14px 26px', fontWeight: 700, opacity: interpolate(cf, [0, 4], [0, 1], clamp)}
       : {fontWeight: 900, transform: preset === 'bounce' || preset === 'typewriter' ? undefined : `scale(${interpolate(enter, [0, 1], [0.82, 1])})`};
 
   return (

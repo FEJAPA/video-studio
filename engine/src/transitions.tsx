@@ -9,7 +9,7 @@ export const DEFAULT_TRANSITION_FRAMES: Record<Transition, number> = {
 };
 
 // Wraps a scene and animates its entrance during its first `n` frames.
-export const TransitionIn: React.FC<{type?: Transition; n?: number; children: React.ReactNode}> = ({type = 'cut', n, children}) => {
+export const TransitionIn: React.FC<{type?: Transition; n?: number; from?: {x: number; y: number}; children: React.ReactNode}> = ({type = 'cut', n, from = {x: 540, y: 960}, children}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const N = n ?? DEFAULT_TRANSITION_FRAMES[type] ?? 0;
@@ -20,7 +20,7 @@ export const TransitionIn: React.FC<{type?: Transition; n?: number; children: Re
   switch (type) {
     case 'zoom-punch': {
       const k = sp(f, fps, {damping: 15, stiffness: 300, mass: 0.6});
-      style = {transform: `scale(${interpolate(k, [0, 1], [1.35, 1])})`, filter: `blur(${(1 - p) * 8}px)`};
+      style = {transform: `scale(${interpolate(k, [0, 1], [1.35, 1])})`, filter: `blur(${(1 - p) * 8}px)`, transformOrigin: `${from.x}px ${from.y}px`};
       break;
     }
     case 'zoom-out':
@@ -42,7 +42,7 @@ export const TransitionIn: React.FC<{type?: Transition; n?: number; children: Re
       style = {transform: `translateX(${(1 - p) * 1080}px)`};
       break;
     case 'circle-wipe':
-      style = {clipPath: `circle(${p * 120}% at 50% 50%)`};
+      style = {clipPath: `circle(${p * Math.hypot(Math.max(from.x, 1080 - from.x), Math.max(from.y, 1920 - from.y))}px at ${from.x}px ${from.y}px)`};
       break;
     case 'blur':
       style = {filter: `blur(${(1 - p) * 30}px)`, opacity: interpolate(f, [0, 4], [0, 1], clamp)};

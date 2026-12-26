@@ -1,22 +1,30 @@
 import React from 'react';
-import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Freeze, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {clamp} from './anim';
 import {Bg, GRADES, Grain, Vignette} from './backgrounds';
 import {CaptionsView} from './captions';
 import {StudioCtx} from './ctx';
 import {font} from './fonts';
 import {LayerView} from './layers';
-import {effectStyle, TransitionIn} from './transitions';
+import {DEFAULT_TRANSITION_FRAMES, effectStyle, TransitionIn} from './transitions';
 import {DEFAULT_THEME, sceneStarts, totalDuration, type Scene, type Timeline, type Word} from './types';
 
 const asset = (s: string) => (/^(https?:|data:)/.test(s) ? s : staticFile(s.replace(/^\.?\//, '')));
+
+// The last frame of a scene, silent, kept behind the entrance of the next one.
+const mute = (s: Scene): Scene => ({
+  ...s,
+  background: s.background?.type === 'video' ? {...s.background, muted: true} : s.background,
+  layers: s.layers?.map((l) => (l.type === 'video' ? {...l, volume: 0} : l)),
+});
 
 const SceneView: React.FC<{s: Scene; frames: number}> = ({s, frames}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const theme = React.useContext(StudioCtx).theme;
   return (
-    <TransitionIn type={s.transitionIn} n={s.transitionFrames}>
+    <TransitionIn type={s.transitionIn} n={s.transitionFrames} from={s.transitionFrom}>
+      <AbsoluteFill style={{background: theme.bg}} />
       <Bg bg={s.background} theme={theme} sceneFrames={frames} />
       {(s.layers ?? []).map((l, i) => {
         const a = Math.round((l.at ?? 0) * fps);
@@ -69,10 +77,24 @@ export const Video: React.FC<{timeline: Timeline; words?: Word[]}> = ({timeline,
           {t.scenes.map((s, i) => {
             const from = Math.round(starts[i] * fps);
             const frames = Math.max(1, Math.round(s.duration * fps));
+            const next = t.scenes[i + 1];
+            const type = next?.transitionIn ?? 'cut';
+            const hold = next && type !== 'cut' ? Math.min((next.transitionFrames ?? DEFAULT_TRANSITION_FRAMES[type]) + 2, Math.round(next.duration * fps)) : 0;
             return (
-              <Sequence key={i} from={from} durationInFrames={frames} name={s.id ?? `scene-${i + 1}`}>
-                <SceneView s={s} frames={frames} />
-              </Sequence>
+              <React.Fragment key={i}>
+                {hold > 0 ? (
+                  <Sequence from={from + frames} durationInFrames={hold} name={`behind-${i + 2}`}>
+                    <Freeze frame={frames - 1}>
+                      <AbsoluteFill style={{isolation: 'isolate'}}>
+                        <SceneView s={mute(s)} frames={frames} />
+                      </AbsoluteFill>
+                    </Freeze>
+                  </Sequence>
+                ) : null}
+                <Sequence from={from} durationInFrames={frames} name={s.id ?? `scene-${i + 1}`}>
+                  <SceneView s={s} frames={frames} />
+                </Sequence>
+              </React.Fragment>
             );
           })}
         </AbsoluteFill>
@@ -109,7 +131,7 @@ export const Video: React.FC<{timeline: Timeline; words?: Word[]}> = ({timeline,
           </Sequence>
         ) : null}
         {(t.audio?.sfx ?? []).map((x, i) => (
-          <Sequence key={i} from={Math.max(0, Math.round(x.at * fps))}>
+          <Sequence key={i} from={Math.max(0, Math.round((x.at - (x.lead ?? 0)) * fps))}>
             <Audio src={asset(x.src)} volume={x.volume ?? 0.7} />
           </Sequence>
         ))}

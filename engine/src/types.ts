@@ -93,6 +93,7 @@ export type Scene = {
   duration: number; // s
   transitionIn?: Transition;
   transitionFrames?: number;
+  transitionFrom?: {x: number; y: number}; // px; circle-wipe opens and zoom-punch grows from this point (what was tapped)
   background?: Background;
   layers?: Layer[];
   note?: string; // director's note, ignored by the engine
@@ -106,13 +107,14 @@ export type Captions = {
   words?: Word[]; // inline words, or
   src?: string; // path to a captions.json (array of Word) inside the job folder (loaded by render.mjs)
   preset?: CaptionPreset;
-  y?: number; // vertical center in px (default 1240)
+  y?: number; // vertical center in px (default 1180)
   size?: number;
   maxWords?: number; // words per chunk (default 3)
   upper?: boolean;
   keywords?: string[]; // words to emphasize (lowercase match)
   color?: string;
   activeColor?: string;
+  box?: string; // minimal preset: css color behind the text, or 'none' (default: dark box, none when color is a dark hex)
   hideDuring?: [number, number][]; // s ranges with no captions
 };
 
@@ -122,7 +124,7 @@ export type Effect =
   | {type: 'zoom'; at: number; dur?: number; scale?: number; x?: number; y?: number} // x/y = zoom origin in px
   | {type: 'rgb-split'; at: number; dur?: number};
 
-export type Sfx = {src: string; at: number; volume?: number};
+export type Sfx = {src: string; at: number; volume?: number; lead?: number}; // at = the visible moment; lead = s before it that the sound starts (hit_s printed by sfx.py)
 
 export type Timeline = {
   meta?: {title?: string; lang?: string; fps?: number; width?: number; height?: number; format?: string; handle?: string};
