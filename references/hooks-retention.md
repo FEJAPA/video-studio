@@ -1,5 +1,7 @@
 # Hooks and retention
 
+When the pace rules here clash with `human-look.md`, follow `human-look.md`.
+
 Evidence level: nearly all numbers in this field come from marketing blogs and creator self-reports, not controlled studies. Treat thresholds as working defaults *(approx.)*. The one consistent finding: viewers decide to stay or scroll in about 1.5-2.5 s.
 
 ## 1. What must happen early

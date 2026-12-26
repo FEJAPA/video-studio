@@ -129,7 +129,7 @@ Overall rules: transitions are punctuation, not decoration. Cut on action or on 
 - Use when: lists (item 1, 2, 3), steps, swipe-like storytelling. Direction must stay consistent for the same sequence. Do not mix with whip pan in the same scene.
 
 ### 3.6 Shape wipe (circle / diagonal)
-- Circle reveal: `clip-path: circle(r at cx cy)` where r goes 0 -> 1500 px over 14 f EASE_IN_OUT, center at the subject or the last tap point. Diagonal bar: a 140 px band in accent color sweeps across at 45 deg over 12 f and reveals the next clip behind it (the band covers the cut at frame 6).
+- Circle reveal: `clip-path: circle(r at cx cy)` where r goes 0 -> 1500 px over 14 f EASE_IN_OUT, center at the subject or the last tap point (`transitionFrom: {x, y}` in the scene). Diagonal bar: a 140 px band in accent color sweeps across at 45 deg over 12 f and reveals the next clip behind it (the band covers the cut at frame 6).
 - Use when: before/after, chapter changes, brand-colored moments. Frequency: <= 2 per video.
 
 ### 3.7 Match cut on beat
@@ -339,7 +339,7 @@ Apply to the footage layer only (not to captions). Combine with an overlay gradi
 
 ## Top picks (quick reference for the director)
 
-Highest impact for a viral video: 1.1 karaoke captions with 1.2 keyword pop, 2.1 hook slam with 7.4 bass hit, 4.4 jump-cut silence removal, 4.1 punch-ins, 3.1 zoom punch, 5.1 progress bar, 5.5 checklist + 7.6 ding, 6.1 gradient mesh for no-footage, 7.9 ducked music with beat-snapped cuts, 5.9 single-action CTA end card.
+The limits in `human-look.md` come first; this is a catalogue to pick one or two things from, not a recipe. Strongest options: 1.1 karaoke captions with 1.2 keyword pop, 2.1 hook slam with 7.4 bass hit, 4.4 jump-cut silence removal, 4.1 punch-ins, 3.1 zoom punch, 5.1 progress bar, 5.5 checklist + 7.6 ding, 6.1 gradient mesh for no-footage, 7.9 ducked music with beat-snapped cuts, 5.9 single-action CTA end card.
 
 ---
 

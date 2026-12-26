@@ -51,7 +51,7 @@ Natural (not rushed) delivery, short-form energy. Numbers are working values *(a
 
 | Language | Words/second | Words per 15 s | Words per 30 s | Words per 60 s |
 |---|---|---|---|---|
-| PT-BR (natural TTS) | 2.5-2.8 | 37-42 | 75-84 | 150-168 |
+| PT-BR (natural TTS) | 2.8-3.3 | 42-50 | 84-99 | 168-198 |
 | PT-BR (fast, energetic creator) | 3.0-3.3 | 45-50 | 90-100 | 180-198 |
 | English (natural TTS) | 2.5-2.8 | 37-42 | 75-84 | 150-168 |
 | English (fast creator) | 3.0-3.3 | 45-50 | 90-100 | 180-198 |
@@ -61,7 +61,7 @@ Notes:
 - Plan the script at 85-90% of the maximum words: reserve silence for hook beat, punches, and the loop gap. Reserve about 1.0-1.5 s at the start and end combined.
 - Formula: `target_words = (duration_s - pauses_s) x wps`. Example: 30 s, 3 s of pauses, 2.6 wps => 70 words.
 - Pauses: 0.25-0.4 s between sentences; 0.5-0.7 s before a payoff.
-- Validate: synthesize the VO, read its duration (ffprobe), then trim the script or raise the TTS speed (max +10-12%, above that it sounds artificial).
+- Validate: synthesize the VO, read its duration (ffprobe), then trim the script (`--speed` up to 1.08 is safe, above that it sounds artificial).
 - Syllable shortcut for PT: about 6.5-7.5 syllables/second at natural pace *(approx.)*.
 
 ## 3. Tone and voice
@@ -70,14 +70,14 @@ Notes:
 - Conversational Brazilian, second person "você", contractions of speech allowed in script: "pra", "tá", "né" (sparingly), "a gente" instead of formal "nós".
 - Short active sentences; verbs first. Avoid gerund chains ("estando fazendo"), avoid translated structures: "Isso é algo que..." -> "Isso aqui..." ; "É importante notar que" -> cut.
 - Avoid anglicism calques: "fazer sentido" is fine, but "no final do dia", "tomar vantagem de", "realizar uma compra", "ao invés de" misused. Prefer "no fim das contas", "aproveitar", "comprar".
-- Use concrete BR references (reais, Pix, mercado, ônibus) not dollars/Walmart. Format numbers as spoken: "R$ 312" is written, say "trezentos e doze reais" in TTS text; spell digits, symbols and acronyms so TTS reads them right.
+- Use concrete BR references (reais, Pix, mercado, ônibus) not dollars/Walmart. Write numbers, prices and hours normally ("R$ 312"): `tts.py` says them in words and the captions keep the digits. Acronyms the voice gets wrong go in `say.json`.
 - Imperatives and direct address: "Olha isso.", "Repara.", "Salva esse vídeo."
 - Avoid empty AI cadence: "Vamos mergulhar", "No mundo de hoje", triple lists of adjectives, em-dash punchlines.
 
 **English**
 - Direct, contractions always ("don't", "it's"), second person, concrete nouns, one idea per sentence.
 - No filler openers ("So, basically", "In this video"). No hype words stack ("game-changing, revolutionary").
-- American default unless the brief says otherwise; spell numbers for TTS if it misreads digits.
+- American default unless the brief says otherwise.
 
 **Both**: write for the ear, read it aloud; if you run out of breath, split. One thought per sentence; cut adverbs.
 
