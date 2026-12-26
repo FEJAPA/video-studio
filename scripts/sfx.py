@@ -5,7 +5,7 @@ Usage:
     python sfx.py <out_dir> [--only name1,name2] [--seed 7]
 
 Writes one 16-bit stereo 44.1 kHz WAV per effect into <out_dir> and prints a
-JSON list of {name, file, duration_s}. Everything is synthesized, nothing is
+JSON list of {name, file, duration_s, hit_s}. hit_s is the `lead` of the cue in timeline.json. Everything is synthesized, nothing is
 downloaded or sampled. Output is deterministic for a given --seed.
 
 Every effect is peak-normalized to -3 dBFS and has short fades to avoid clicks.
@@ -19,6 +19,8 @@ import wave
 import zlib
 
 import numpy as np
+
+import lib.vs_env  # noqa: F401  accents in the console, short errors
 
 SR = 44100
 PEAK = 10 ** (-3 / 20)  # -3 dBFS
@@ -416,6 +418,15 @@ def render(name, seed):
     return finish(y, fade_in=max(fade_in, 0.0), fade_out=0.005)
 
 
+def hit(name, y):
+    """Second at which the effect lands: the loudest moment of the ones that build up, the start of the rest."""
+    if name not in ("whoosh", "swoosh-up", "riser"):
+        return 0.0
+    k = SR // 100
+    e = (y[: len(y) // k * k] ** 2).mean(axis=1).reshape(-1, k).mean(axis=1)
+    return round(int(np.argmax(e)) * k / SR, 2)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Synthesize sound effects as 16-bit stereo 44.1 kHz WAV.")
     ap.add_argument("out_dir")
@@ -434,7 +445,7 @@ def main(argv=None):
         y = render(name, args.seed)
         path = os.path.join(args.out_dir, name + ".wav")
         write_wav(path, y)
-        result.append({"name": name, "file": os.path.abspath(path), "duration_s": round(len(y) / SR, 3)})
+        result.append({"name": name, "file": os.path.abspath(path), "duration_s": round(len(y) / SR, 3), "hit_s": hit(name, y)})
     print(json.dumps(result, indent=2))
     return 0
 

@@ -24,6 +24,8 @@ import zlib
 
 import numpy as np
 
+import lib.vs_env  # noqa: F401  accents in the console, short errors
+
 SR = 44100
 FADE_OUT = 1.5
 TARGET_RMS_DB = -17.0
