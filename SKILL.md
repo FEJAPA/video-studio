@@ -135,7 +135,7 @@ runs locally and costs no tokens; keep the model's share small:
 - The voice is synthetic; if the user plans to publish, remind them once that platforms may require an
   AI-generated content label.
 - Keep functional text >= 44 px on a 1080x1920 frame (captions 76-96 px).
-- No AI watermarks in the deliverables (run `remove-ai-watermarks` on texts you hand over).
+- No AI watermarks in the deliverables (run `leave-no-trace` on texts you hand over).
 - Long renders and model downloads run in the background; never poll faster than needed.
 
 ## Extending
