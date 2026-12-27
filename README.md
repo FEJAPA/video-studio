@@ -36,7 +36,7 @@ prévia (`formats/README.md`).
 ## Instalação
 
 ```bash
-git clone https://github.com/FEJAPA/video-studio ~/.claude/skills/video-studio
+git clone https://github.com/FEJAPA/video-studio "$HOME/.claude/skills/video-studio"
 ```
 
 Depois siga `references/setup.md` para criar o ambiente local (uma vez só). Numa sessão nova do Claude Code,
